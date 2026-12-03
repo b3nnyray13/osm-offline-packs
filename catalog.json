@@ -39,9 +39,9 @@
           "kind": "restrictions",
           "file": "AD-restrictions.zip",
           "bytes": 113513,
-          "sha256": "cd04986fa66bfb2cf0b826321c366f1a9f7da4496c1dcfc714fbc5259a4e1e2e",
+          "sha256": "2dbeb387571ba3e1ba59aeecbfd6415ca3f9562b5e511e6c90db38f13882ed88",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-AD/AD-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ],
       "country": "AD",
@@ -87,9 +87,9 @@
           "kind": "restrictions",
           "file": "AL-restrictions.zip",
           "bytes": 504547,
-          "sha256": "3b460c10c9f86dc0a109c2c236805b97237e79d7db1e8deb6c73990de45de936",
+          "sha256": "8da697e0e73155d4ea57a9e7e67ac20335e0cc4c8c47c7f4b744055b854a240c",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-AL/AL-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -132,10 +132,10 @@
         {
           "kind": "restrictions",
           "file": "AT-restrictions.zip",
-          "bytes": 10902080,
-          "sha256": "a6a9a452a47db3b1ed63657e855d434ef5a6cdbae40ca59e3b220b1af461cac0",
+          "bytes": 10912497,
+          "sha256": "b319743192b4fe99c14e8695bc11a63011f36f6e0e1d3b633db41b6a22abeb2b",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-AT/AT-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -178,10 +178,10 @@
         {
           "kind": "restrictions",
           "file": "BA-restrictions.zip",
-          "bytes": 626977,
-          "sha256": "3a773ab193ad386e5b080441df1e13d7d3ec7a424271909cf2c8976afae36133",
+          "bytes": 626991,
+          "sha256": "ce300a8d7dbd8f831e82c2116d71603f0ad81bbb0d1b1d4992b0178b48d5ecd1",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-BA/BA-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -224,10 +224,10 @@
         {
           "kind": "restrictions",
           "file": "BE-restrictions.zip",
-          "bytes": 7564995,
-          "sha256": "7e8658a4f9983bf84b92dbb5055dee9319a9cc2cea37f144ffb092d5090f25fe",
+          "bytes": 7566192,
+          "sha256": "4f4dc6d33c43d2f3dbe36b6abcc169b1e2e86282392a2879333e10cb5cab9491",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-BE/BE-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -270,10 +270,10 @@
         {
           "kind": "restrictions",
           "file": "BG-restrictions.zip",
-          "bytes": 1470127,
-          "sha256": "fdef332ef30d92658591e0466d24e3cb7e6d9b07ed736f69c5e16508dd537fb3",
+          "bytes": 1469492,
+          "sha256": "f3df6da4e51a8663db523b93e73197c67ba80ba6f7270ac78fdac9173000e776",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-BG/BG-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -316,10 +316,10 @@
         {
           "kind": "restrictions",
           "file": "BY-restrictions.zip",
-          "bytes": 2995163,
-          "sha256": "95a3f75f0727fb3210d25a93f4dae73c30deb653ba28a52d8bea7214f3c1b074",
+          "bytes": 2995116,
+          "sha256": "1cfacccbea7454d98ccf61cd8984371a81eb200e48cdda0327ec9f44eb62dae2",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-BY/BY-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -362,10 +362,10 @@
         {
           "kind": "restrictions",
           "file": "CH-restrictions.zip",
-          "bytes": 12247712,
-          "sha256": "4f8d10dd5dd1d0b177c008ea1a47f8d42110d9806bc69f6d2520241034ac5e4f",
+          "bytes": 12248637,
+          "sha256": "32621e48607e64cf2ce29bbdbf95b649c487b5b2a86171b9ab63cdd2c232d8ad",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-CH/CH-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -409,9 +409,9 @@
           "kind": "restrictions",
           "file": "CY-restrictions.zip",
           "bytes": 421440,
-          "sha256": "c05ca3168830f80d4c5b9781d7de95e42edc0ab57a0b38f4830df1a0570df030",
+          "sha256": "b585f0a87c93306697c609d852bfa3e0104fe213a3e8d34c57e6c908a1371075",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-CY/CY-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -454,10 +454,10 @@
         {
           "kind": "restrictions",
           "file": "CZ-restrictions.zip",
-          "bytes": 7696993,
-          "sha256": "ca4371dec695e867316c035f84699026701d19e629af66ff6bdf118d30e5a6df",
+          "bytes": 7698989,
+          "sha256": "efb680eae2e353cc16ed540f037fe60aadec986586bccf7b8b6b03c0da67ede1",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-CZ/CZ-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -500,10 +500,10 @@
         {
           "kind": "restrictions",
           "file": "DE-restrictions.zip",
-          "bytes": 63579447,
-          "sha256": "9f1f9bfacb18dae5351bac53552772e9b8bd007438627011f5f56815d19a6303",
+          "bytes": 63580711,
+          "sha256": "e92cc93edc417c76b7f399af5e65f97716797f40247d33f645af353680eeadca",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-DE/DE-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -546,10 +546,10 @@
         {
           "kind": "restrictions",
           "file": "DE-restrictions.zip",
-          "bytes": 63579447,
-          "sha256": "9f1f9bfacb18dae5351bac53552772e9b8bd007438627011f5f56815d19a6303",
+          "bytes": 63580711,
+          "sha256": "e92cc93edc417c76b7f399af5e65f97716797f40247d33f645af353680eeadca",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-DE/DE-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -592,10 +592,10 @@
         {
           "kind": "restrictions",
           "file": "DE-restrictions.zip",
-          "bytes": 63579447,
-          "sha256": "9f1f9bfacb18dae5351bac53552772e9b8bd007438627011f5f56815d19a6303",
+          "bytes": 63580711,
+          "sha256": "e92cc93edc417c76b7f399af5e65f97716797f40247d33f645af353680eeadca",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-DE/DE-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -652,10 +652,10 @@
         {
           "kind": "restrictions",
           "file": "DE-restrictions.zip",
-          "bytes": 63579447,
-          "sha256": "9f1f9bfacb18dae5351bac53552772e9b8bd007438627011f5f56815d19a6303",
+          "bytes": 63580711,
+          "sha256": "e92cc93edc417c76b7f399af5e65f97716797f40247d33f645af353680eeadca",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-DE/DE-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -698,10 +698,10 @@
         {
           "kind": "restrictions",
           "file": "DK-restrictions.zip",
-          "bytes": 3428875,
-          "sha256": "a04bb12e24deea1dcf91521dc1c1178eb6df43623bf2443cfeb36031c9715614",
+          "bytes": 3429118,
+          "sha256": "96169250b3892cafb48f1f54f5f5348777e1e2d1a125250508d13296317c079e",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-DK/DK-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -745,9 +745,9 @@
           "kind": "restrictions",
           "file": "EE-restrictions.zip",
           "bytes": 775539,
-          "sha256": "877191be98dc7069bd10db2f6d22475cbbd05bb73706170bea6079e98c318c42",
+          "sha256": "9c5ddb384d661fbaaa96f1fdc2b02f383a082034f7f452b2c867b6ed5d176b64",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-EE/EE-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -790,10 +790,10 @@
         {
           "kind": "restrictions",
           "file": "ES-restrictions.zip",
-          "bytes": 32417261,
-          "sha256": "619208c91457d61da46e1498821a7bbfc71d012f80e3125faa437ccf7e74a421",
+          "bytes": 32427194,
+          "sha256": "d31130e6da54c6b0b3472734d71fdf2ee18547bb20dff6e47ff5a6df639a7e38",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-ES/ES-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -836,10 +836,10 @@
         {
           "kind": "restrictions",
           "file": "ES-restrictions.zip",
-          "bytes": 32417261,
-          "sha256": "619208c91457d61da46e1498821a7bbfc71d012f80e3125faa437ccf7e74a421",
+          "bytes": 32427194,
+          "sha256": "d31130e6da54c6b0b3472734d71fdf2ee18547bb20dff6e47ff5a6df639a7e38",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-ES/ES-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -882,10 +882,10 @@
         {
           "kind": "restrictions",
           "file": "ES-restrictions.zip",
-          "bytes": 32417261,
-          "sha256": "619208c91457d61da46e1498821a7bbfc71d012f80e3125faa437ccf7e74a421",
+          "bytes": 32427194,
+          "sha256": "d31130e6da54c6b0b3472734d71fdf2ee18547bb20dff6e47ff5a6df639a7e38",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-ES/ES-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -928,10 +928,10 @@
         {
           "kind": "restrictions",
           "file": "ES-restrictions.zip",
-          "bytes": 32417261,
-          "sha256": "619208c91457d61da46e1498821a7bbfc71d012f80e3125faa437ccf7e74a421",
+          "bytes": 32427194,
+          "sha256": "d31130e6da54c6b0b3472734d71fdf2ee18547bb20dff6e47ff5a6df639a7e38",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-ES/ES-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -974,10 +974,10 @@
         {
           "kind": "restrictions",
           "file": "ES-restrictions.zip",
-          "bytes": 32417261,
-          "sha256": "619208c91457d61da46e1498821a7bbfc71d012f80e3125faa437ccf7e74a421",
+          "bytes": 32427194,
+          "sha256": "d31130e6da54c6b0b3472734d71fdf2ee18547bb20dff6e47ff5a6df639a7e38",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-ES/ES-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -1020,10 +1020,10 @@
         {
           "kind": "restrictions",
           "file": "ES-restrictions.zip",
-          "bytes": 32417261,
-          "sha256": "619208c91457d61da46e1498821a7bbfc71d012f80e3125faa437ccf7e74a421",
+          "bytes": 32427194,
+          "sha256": "d31130e6da54c6b0b3472734d71fdf2ee18547bb20dff6e47ff5a6df639a7e38",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-ES/ES-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -1066,10 +1066,10 @@
         {
           "kind": "restrictions",
           "file": "FI-restrictions.zip",
-          "bytes": 8046251,
-          "sha256": "3e4f67e32814e9129cedf977186cbde2812fce39c2638abc4569b73a4538ebd8",
+          "bytes": 8045930,
+          "sha256": "b90c106f2590ff4cc3233285dc250c00b1debe238ba0851949b45622724cc92a",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-FI/FI-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1112,10 +1112,10 @@
         {
           "kind": "restrictions",
           "file": "FR-restrictions.zip",
-          "bytes": 43915240,
-          "sha256": "49de554d36d17e93e8963ab471a0d400afb4eae6365af2344c3a1ea6f48e6be9",
+          "bytes": 43922865,
+          "sha256": "bbe85004aee4376c67d90bbdf1b91e9048e5ce236753377637caa2a4d0aa77b4",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-FR/FR-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1158,10 +1158,10 @@
         {
           "kind": "restrictions",
           "file": "FR-restrictions.zip",
-          "bytes": 43915240,
-          "sha256": "49de554d36d17e93e8963ab471a0d400afb4eae6365af2344c3a1ea6f48e6be9",
+          "bytes": 43922865,
+          "sha256": "bbe85004aee4376c67d90bbdf1b91e9048e5ce236753377637caa2a4d0aa77b4",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-FR/FR-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1204,10 +1204,10 @@
         {
           "kind": "restrictions",
           "file": "FR-restrictions.zip",
-          "bytes": 43915240,
-          "sha256": "49de554d36d17e93e8963ab471a0d400afb4eae6365af2344c3a1ea6f48e6be9",
+          "bytes": 43922865,
+          "sha256": "bbe85004aee4376c67d90bbdf1b91e9048e5ce236753377637caa2a4d0aa77b4",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-FR/FR-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1250,10 +1250,10 @@
         {
           "kind": "restrictions",
           "file": "FR-restrictions.zip",
-          "bytes": 43915240,
-          "sha256": "49de554d36d17e93e8963ab471a0d400afb4eae6365af2344c3a1ea6f48e6be9",
+          "bytes": 43922865,
+          "sha256": "bbe85004aee4376c67d90bbdf1b91e9048e5ce236753377637caa2a4d0aa77b4",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-FR/FR-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1310,10 +1310,10 @@
         {
           "kind": "restrictions",
           "file": "GB-restrictions.zip",
-          "bytes": 39831669,
-          "sha256": "e46ecbce2e21c2c42120ae86816d1b924686bf4b694f445e761eb4e094f98ea6",
+          "bytes": 39833053,
+          "sha256": "68f8680fc4d5a310930c9920e43b04642c3e32ca1048fdc7048a9859c78644f6",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-GB/GB-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1356,10 +1356,10 @@
         {
           "kind": "restrictions",
           "file": "GB-restrictions.zip",
-          "bytes": 39831669,
-          "sha256": "e46ecbce2e21c2c42120ae86816d1b924686bf4b694f445e761eb4e094f98ea6",
+          "bytes": 39833053,
+          "sha256": "68f8680fc4d5a310930c9920e43b04642c3e32ca1048fdc7048a9859c78644f6",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-GB/GB-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1402,10 +1402,10 @@
         {
           "kind": "restrictions",
           "file": "GR-restrictions.zip",
-          "bytes": 2862065,
-          "sha256": "4ccda5d43af9abdd55e226ded4253433bcb241597660093b7e18e5b905b9d39f",
+          "bytes": 2862123,
+          "sha256": "46c55574138ed9807bbde79a5c4a79f0b3302555661b0657d5a72a9db3a07907",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-GR/GR-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1449,9 +1449,9 @@
           "kind": "restrictions",
           "file": "HR-restrictions.zip",
           "bytes": 1741238,
-          "sha256": "0dd7b493d59f00266eb9a0e4738bf384589e7d10844e5509ebad01bb6deb7585",
+          "sha256": "bf2de43c428b22b97e0b712545924a7e65cf39eb21c5aa59df9ece80b849644c",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-HR/HR-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1494,10 +1494,10 @@
         {
           "kind": "restrictions",
           "file": "HU-restrictions.zip",
-          "bytes": 2787882,
-          "sha256": "71169948bf1fb3e339b18043204af5697ec8c312289e69e8e030be22faae1265",
+          "bytes": 2788086,
+          "sha256": "4810297583e22301bb52ec1068aa465fac4030aa5f8e5f6746fcdd1c88a3f03c",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-HU/HU-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1540,10 +1540,10 @@
         {
           "kind": "restrictions",
           "file": "IE-restrictions.zip",
-          "bytes": 2498239,
-          "sha256": "22978096135bfa08fd93562fbc87d3e943ec906e1f9f6eded802bf25b5076c25",
+          "bytes": 2498860,
+          "sha256": "f6d88924b95fb9fbbc3a398e4cf6ff985feb351d7fea42e90d1f12466812e795",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-IE/IE-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1587,9 +1587,9 @@
           "kind": "restrictions",
           "file": "IS-restrictions.zip",
           "bytes": 509090,
-          "sha256": "c9904d6cf2f1d98703c1eb6d78b9d07c6bbc44c4f97a2567161715a2b417dacc",
+          "sha256": "775dc4a00fcf6242019fc70d126720cda024c595a16521106227e9e2398a336c",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-IS/IS-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1632,10 +1632,10 @@
         {
           "kind": "restrictions",
           "file": "IT-restrictions.zip",
-          "bytes": 37508666,
-          "sha256": "30db1abfdf3dc75808087553ae227676905d183d17f314138ce6d9de5777d8f9",
+          "bytes": 37510543,
+          "sha256": "394556eff5b8e92fe85e0a6ad2b5bb6df3cc1659c2f2e574357b85f47dcd794b",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-IT/IT-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1678,10 +1678,10 @@
         {
           "kind": "restrictions",
           "file": "IT-restrictions.zip",
-          "bytes": 37508666,
-          "sha256": "30db1abfdf3dc75808087553ae227676905d183d17f314138ce6d9de5777d8f9",
+          "bytes": 37510543,
+          "sha256": "394556eff5b8e92fe85e0a6ad2b5bb6df3cc1659c2f2e574357b85f47dcd794b",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-IT/IT-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1724,10 +1724,10 @@
         {
           "kind": "restrictions",
           "file": "IT-restrictions.zip",
-          "bytes": 37508666,
-          "sha256": "30db1abfdf3dc75808087553ae227676905d183d17f314138ce6d9de5777d8f9",
+          "bytes": 37510543,
+          "sha256": "394556eff5b8e92fe85e0a6ad2b5bb6df3cc1659c2f2e574357b85f47dcd794b",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-IT/IT-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1770,10 +1770,10 @@
         {
           "kind": "restrictions",
           "file": "IT-restrictions.zip",
-          "bytes": 37508666,
-          "sha256": "30db1abfdf3dc75808087553ae227676905d183d17f314138ce6d9de5777d8f9",
+          "bytes": 37510543,
+          "sha256": "394556eff5b8e92fe85e0a6ad2b5bb6df3cc1659c2f2e574357b85f47dcd794b",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-IT/IT-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1816,10 +1816,10 @@
         {
           "kind": "restrictions",
           "file": "IT-restrictions.zip",
-          "bytes": 37508666,
-          "sha256": "30db1abfdf3dc75808087553ae227676905d183d17f314138ce6d9de5777d8f9",
+          "bytes": 37510543,
+          "sha256": "394556eff5b8e92fe85e0a6ad2b5bb6df3cc1659c2f2e574357b85f47dcd794b",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-IT/IT-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1863,9 +1863,9 @@
           "kind": "restrictions",
           "file": "LT-restrictions.zip",
           "bytes": 582473,
-          "sha256": "ece2cf06b13573125a1bf9ed2abfd6bcad5e1553594ecf1b491835366ba0932a",
+          "sha256": "98d959b1aac5eec64db3a9ae81530e85e70dcc152d5f3d93cbe097d69d218d30",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-LT/LT-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1908,10 +1908,10 @@
         {
           "kind": "restrictions",
           "file": "LU-restrictions.zip",
-          "bytes": 958854,
-          "sha256": "a1e87303990901af5aff04ea349179e367dffac6578bfea96401c49583e2d5bc",
+          "bytes": 959235,
+          "sha256": "6fe72d885fe1cdb705b509de14e9990cb80a6b7ac0eb460a789a04d067e42c44",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-LU/LU-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -1954,10 +1954,10 @@
         {
           "kind": "restrictions",
           "file": "LV-restrictions.zip",
-          "bytes": 1046110,
-          "sha256": "ad8124c1cce66e2bdfaa73956ac223451ede69739c69e9a5ef3f41290c496010",
+          "bytes": 1045955,
+          "sha256": "f2a12af64bb191d0a762a1e22cfa588b1f3f12f4b8fc849d22910b216d84850f",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-LV/LV-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -2001,9 +2001,9 @@
           "kind": "restrictions",
           "file": "MC-restrictions.zip",
           "bytes": 22918,
-          "sha256": "36e94a4fcdb7dc5a2e07f068c209666d9c3fcb8d5aa526b86d05b28950d75cae",
+          "sha256": "8a0def2566f327a790fb4c752a617c583b8d7aa15b80bc8f7431fb59048da8e4",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-MC/MC-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -2046,10 +2046,10 @@
         {
           "kind": "restrictions",
           "file": "MD-restrictions.zip",
-          "bytes": 232796,
-          "sha256": "1f518950c9b13b93ceb0c87e7c12732e2f7141502301ad66b2ffd1161de92791",
+          "bytes": 232630,
+          "sha256": "a65db7528f963ec4d9a243155e25d9354d8cb7b671955d55a5242b87be282842",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-MD/MD-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -2093,9 +2093,9 @@
           "kind": "restrictions",
           "file": "ME-restrictions.zip",
           "bytes": 176641,
-          "sha256": "6203964b0223f0157dd34b8ba305a9c7c98fb8cc30d0831cdfecf7e242157e6a",
+          "sha256": "c81c95b48cb189a65cf6b1f83ed9e7ed329f0ad7229adbf71a7af147e6a7060f",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-ME/ME-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -2138,10 +2138,10 @@
         {
           "kind": "restrictions",
           "file": "MK-restrictions.zip",
-          "bytes": 263402,
-          "sha256": "9fa2a988fb968a04502d0cc541e99a277a83fcacaa8dd151d0c21f4e5b7c7c5b",
+          "bytes": 263401,
+          "sha256": "65ad580ca0633f3f4b2ab5b1187bd2804ec26741f0bee0cae8eeda60e27e82c5",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-MK/MK-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -2230,10 +2230,10 @@
         {
           "kind": "restrictions",
           "file": "NL-restrictions.zip",
-          "bytes": 30896952,
-          "sha256": "8f755df45fb5fb4c9ac6a8d71f9757d2f9eecf612bf21811407449e4875a1102",
+          "bytes": 30908034,
+          "sha256": "f84b8a08397cedc8541d1a38857733006b64ed58f160067280258594bdd9fd2f",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-NL/NL-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -2290,10 +2290,10 @@
         {
           "kind": "restrictions",
           "file": "NO-restrictions.zip",
-          "bytes": 8149727,
-          "sha256": "341f3a181e9d928eaf858c79e3a053e3fe2bd1621e4070ce713856b9a13f1e42",
+          "bytes": 8123100,
+          "sha256": "337d0bec26e1e024c6590bc337b63a9211fbf924185d47945d6c0960432fead7",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-NO/NO-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -2350,10 +2350,10 @@
         {
           "kind": "restrictions",
           "file": "PL-restrictions.zip",
-          "bytes": 20894749,
-          "sha256": "1dfe8d795deaee37231a683fdf4e2ce779a6010cf922a7c5c7d7a20c032d91fc",
+          "bytes": 20449361,
+          "sha256": "41066e90fef1b9aea3c61511cfb6626fbc29f22b9ac535f3957554397bf9a6cb",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-PL/PL-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -2396,10 +2396,10 @@
         {
           "kind": "restrictions",
           "file": "PT-restrictions.zip",
-          "bytes": 5097595,
-          "sha256": "a37d0f8b54dc286e7c57eb58bbff04694e225d8ac34ec5d1bb9d3b9f0f8fec3d",
+          "bytes": 5098065,
+          "sha256": "af0927db08c0f7f9d1dc8c0ea5d166e67c1ae197631acc33efc1333f5013247b",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-PT/PT-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-02"
         }
       ]
     },
@@ -2488,10 +2488,10 @@
         {
           "kind": "restrictions",
           "file": "RS-restrictions.zip",
-          "bytes": 636923,
-          "sha256": "aa1b2b3e0c08909decc8b4baf25dc7e810692664d94335af25fc3f50ca3d3ddd",
+          "bytes": 632112,
+          "sha256": "cae73e4e1d124f972afb46907c66c4393c39b17e1ec8125451e7bff96e952192",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-RS/RS-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -2534,10 +2534,10 @@
         {
           "kind": "restrictions",
           "file": "SE-restrictions.zip",
-          "bytes": 15582099,
-          "sha256": "65ab5fefd08c625ae3b027d37b20928e75d4303a5b514b456bd68b4d6d2d6877",
+          "bytes": 15663632,
+          "sha256": "210fb671c3a6873940b1e858b6a52fcb52879a6879768caca631d434c70c5bb5",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-SE/SE-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -2580,10 +2580,10 @@
         {
           "kind": "restrictions",
           "file": "SI-restrictions.zip",
-          "bytes": 2214810,
-          "sha256": "8537a7a65e1d61ca7f619ec0cc5954e334a7aa4da5cdc30fd93df30770461263",
+          "bytes": 2215068,
+          "sha256": "8d0b848648f0ba4f4c0eaa47f832138fed62421880065045e747d68ca141880b",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-SI/SI-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -2626,10 +2626,10 @@
         {
           "kind": "restrictions",
           "file": "SK-restrictions.zip",
-          "bytes": 3307945,
-          "sha256": "4a1574c8396e59c5a53c0a9efed29bdecd6808d1687d34071dbbb7ffc53d7a56",
+          "bytes": 3308617,
+          "sha256": "ac9588337cf0b90bf720a3e88103fb510f3a8ff79d1678580bcd0d659cd35e88",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-SK/SK-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -2672,10 +2672,10 @@
         {
           "kind": "restrictions",
           "file": "TR-restrictions.zip",
-          "bytes": 2846332,
-          "sha256": "62fbc933c47c92e68892bc615ee87da88a3478f405887587b414bf1329049446",
+          "bytes": 2847292,
+          "sha256": "0a1ba370450d4208711e42ec2ddc40c47d138b4e5ae3b067904099a8599a152c",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-TR/TR-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     },
@@ -2718,10 +2718,10 @@
         {
           "kind": "restrictions",
           "file": "UA-restrictions.zip",
-          "bytes": 3467751,
-          "sha256": "429dc773cd11dc2e6b92f9966e6a76ad11db5489b503ea476f06329b50c41efc",
+          "bytes": 3468302,
+          "sha256": "57b54080e100e62a5b6ee27a96a4c8209b436a372d0eb4313ee0721e3167dd0b",
           "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-UA/UA-restrictions.zip",
-          "osmDate": "2026-12-01"
+          "osmDate": "2026-12-03"
         }
       ]
     }
@@ -2740,202 +2740,202 @@
     "BG": {
       "kind": "restrictions",
       "file": "BG-restrictions.zip",
-      "bytes": 1470127,
-      "sha256": "fdef332ef30d92658591e0466d24e3cb7e6d9b07ed736f69c5e16508dd537fb3",
+      "bytes": 1469492,
+      "sha256": "f3df6da4e51a8663db523b93e73197c67ba80ba6f7270ac78fdac9173000e776",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-BG/BG-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "AD": {
       "kind": "restrictions",
       "file": "AD-restrictions.zip",
       "bytes": 113513,
-      "sha256": "cd04986fa66bfb2cf0b826321c366f1a9f7da4496c1dcfc714fbc5259a4e1e2e",
+      "sha256": "2dbeb387571ba3e1ba59aeecbfd6415ca3f9562b5e511e6c90db38f13882ed88",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-AD/AD-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "BE": {
       "kind": "restrictions",
       "file": "BE-restrictions.zip",
-      "bytes": 7564995,
-      "sha256": "7e8658a4f9983bf84b92dbb5055dee9319a9cc2cea37f144ffb092d5090f25fe",
+      "bytes": 7566192,
+      "sha256": "4f4dc6d33c43d2f3dbe36b6abcc169b1e2e86282392a2879333e10cb5cab9491",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-BE/BE-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "AL": {
       "kind": "restrictions",
       "file": "AL-restrictions.zip",
       "bytes": 504547,
-      "sha256": "3b460c10c9f86dc0a109c2c236805b97237e79d7db1e8deb6c73990de45de936",
+      "sha256": "8da697e0e73155d4ea57a9e7e67ac20335e0cc4c8c47c7f4b744055b854a240c",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-AL/AL-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "PT": {
       "kind": "restrictions",
       "file": "PT-restrictions.zip",
-      "bytes": 5097595,
-      "sha256": "a37d0f8b54dc286e7c57eb58bbff04694e225d8ac34ec5d1bb9d3b9f0f8fec3d",
+      "bytes": 5098065,
+      "sha256": "af0927db08c0f7f9d1dc8c0ea5d166e67c1ae197631acc33efc1333f5013247b",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-PT/PT-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "TR": {
       "kind": "restrictions",
       "file": "TR-restrictions.zip",
-      "bytes": 2846332,
-      "sha256": "62fbc933c47c92e68892bc615ee87da88a3478f405887587b414bf1329049446",
+      "bytes": 2847292,
+      "sha256": "0a1ba370450d4208711e42ec2ddc40c47d138b4e5ae3b067904099a8599a152c",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-TR/TR-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-03"
     },
     "LI": {
       "kind": "restrictions",
       "file": "LI-restrictions.zip",
       "bytes": 120064,
-      "sha256": "8535103556b6d174b0585efb26fb76cd513c1c3275a70f6bd5a481ae499c5e60",
+      "sha256": "de19071a79ac8cd420dbf32b17dad7deab67651dd8fe895a35402db347af34cd",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-LI/LI-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "ME": {
       "kind": "restrictions",
       "file": "ME-restrictions.zip",
       "bytes": 176641,
-      "sha256": "6203964b0223f0157dd34b8ba305a9c7c98fb8cc30d0831cdfecf7e242157e6a",
+      "sha256": "c81c95b48cb189a65cf6b1f83ed9e7ed329f0ad7229adbf71a7af147e6a7060f",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-ME/ME-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "DK": {
       "kind": "restrictions",
       "file": "DK-restrictions.zip",
-      "bytes": 3428875,
-      "sha256": "a04bb12e24deea1dcf91521dc1c1178eb6df43623bf2443cfeb36031c9715614",
+      "bytes": 3429118,
+      "sha256": "96169250b3892cafb48f1f54f5f5348777e1e2d1a125250508d13296317c079e",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-DK/DK-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "LV": {
       "kind": "restrictions",
       "file": "LV-restrictions.zip",
-      "bytes": 1046110,
-      "sha256": "ad8124c1cce66e2bdfaa73956ac223451ede69739c69e9a5ef3f41290c496010",
+      "bytes": 1045955,
+      "sha256": "f2a12af64bb191d0a762a1e22cfa588b1f3f12f4b8fc849d22910b216d84850f",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-LV/LV-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "GB": {
       "kind": "restrictions",
       "file": "GB-restrictions.zip",
-      "bytes": 39831669,
-      "sha256": "e46ecbce2e21c2c42120ae86816d1b924686bf4b694f445e761eb4e094f98ea6",
+      "bytes": 39833053,
+      "sha256": "68f8680fc4d5a310930c9920e43b04642c3e32ca1048fdc7048a9859c78644f6",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-GB/GB-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "NL": {
       "kind": "restrictions",
       "file": "NL-restrictions.zip",
-      "bytes": 30896952,
-      "sha256": "8f755df45fb5fb4c9ac6a8d71f9757d2f9eecf612bf21811407449e4875a1102",
+      "bytes": 30908034,
+      "sha256": "f84b8a08397cedc8541d1a38857733006b64ed58f160067280258594bdd9fd2f",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-NL/NL-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "LU": {
       "kind": "restrictions",
       "file": "LU-restrictions.zip",
-      "bytes": 958854,
-      "sha256": "a1e87303990901af5aff04ea349179e367dffac6578bfea96401c49583e2d5bc",
+      "bytes": 959235,
+      "sha256": "6fe72d885fe1cdb705b509de14e9990cb80a6b7ac0eb460a789a04d067e42c44",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-LU/LU-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "HR": {
       "kind": "restrictions",
       "file": "HR-restrictions.zip",
       "bytes": 1741238,
-      "sha256": "0dd7b493d59f00266eb9a0e4738bf384589e7d10844e5509ebad01bb6deb7585",
+      "sha256": "bf2de43c428b22b97e0b712545924a7e65cf39eb21c5aa59df9ece80b849644c",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-HR/HR-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "CY": {
       "kind": "restrictions",
       "file": "CY-restrictions.zip",
       "bytes": 421440,
-      "sha256": "c05ca3168830f80d4c5b9781d7de95e42edc0ab57a0b38f4830df1a0570df030",
+      "sha256": "b585f0a87c93306697c609d852bfa3e0104fe213a3e8d34c57e6c908a1371075",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-CY/CY-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "SK": {
       "kind": "restrictions",
       "file": "SK-restrictions.zip",
-      "bytes": 3307945,
-      "sha256": "4a1574c8396e59c5a53c0a9efed29bdecd6808d1687d34071dbbb7ffc53d7a56",
+      "bytes": 3308617,
+      "sha256": "ac9588337cf0b90bf720a3e88103fb510f3a8ff79d1678580bcd0d659cd35e88",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-SK/SK-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-03"
     },
     "SE": {
       "kind": "restrictions",
       "file": "SE-restrictions.zip",
-      "bytes": 15582099,
-      "sha256": "65ab5fefd08c625ae3b027d37b20928e75d4303a5b514b456bd68b4d6d2d6877",
+      "bytes": 15663632,
+      "sha256": "210fb671c3a6873940b1e858b6a52fcb52879a6879768caca631d434c70c5bb5",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-SE/SE-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-03"
     },
     "NO": {
       "kind": "restrictions",
       "file": "NO-restrictions.zip",
-      "bytes": 8149727,
-      "sha256": "341f3a181e9d928eaf858c79e3a053e3fe2bd1621e4070ce713856b9a13f1e42",
+      "bytes": 8123100,
+      "sha256": "337d0bec26e1e024c6590bc337b63a9211fbf924185d47945d6c0960432fead7",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-NO/NO-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "CH": {
       "kind": "restrictions",
       "file": "CH-restrictions.zip",
-      "bytes": 12247712,
-      "sha256": "4f8d10dd5dd1d0b177c008ea1a47f8d42110d9806bc69f6d2520241034ac5e4f",
+      "bytes": 12248637,
+      "sha256": "32621e48607e64cf2ce29bbdbf95b649c487b5b2a86171b9ab63cdd2c232d8ad",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-CH/CH-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-03"
     },
     "MC": {
       "kind": "restrictions",
       "file": "MC-restrictions.zip",
       "bytes": 22918,
-      "sha256": "36e94a4fcdb7dc5a2e07f068c209666d9c3fcb8d5aa526b86d05b28950d75cae",
+      "sha256": "8a0def2566f327a790fb4c752a617c583b8d7aa15b80bc8f7431fb59048da8e4",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-MC/MC-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "SI": {
       "kind": "restrictions",
       "file": "SI-restrictions.zip",
-      "bytes": 2214810,
-      "sha256": "8537a7a65e1d61ca7f619ec0cc5954e334a7aa4da5cdc30fd93df30770461263",
+      "bytes": 2215068,
+      "sha256": "8d0b848648f0ba4f4c0eaa47f832138fed62421880065045e747d68ca141880b",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-SI/SI-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-03"
     },
     "BY": {
       "kind": "restrictions",
       "file": "BY-restrictions.zip",
-      "bytes": 2995163,
-      "sha256": "95a3f75f0727fb3210d25a93f4dae73c30deb653ba28a52d8bea7214f3c1b074",
+      "bytes": 2995116,
+      "sha256": "1cfacccbea7454d98ccf61cd8984371a81eb200e48cdda0327ec9f44eb62dae2",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-BY/BY-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "AT": {
       "kind": "restrictions",
       "file": "AT-restrictions.zip",
-      "bytes": 10902080,
-      "sha256": "a6a9a452a47db3b1ed63657e855d434ef5a6cdbae40ca59e3b220b1af461cac0",
+      "bytes": 10912497,
+      "sha256": "b319743192b4fe99c14e8695bc11a63011f36f6e0e1d3b633db41b6a22abeb2b",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-AT/AT-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "PL": {
       "kind": "restrictions",
       "file": "PL-restrictions.zip",
-      "bytes": 20894749,
-      "sha256": "1dfe8d795deaee37231a683fdf4e2ce779a6010cf922a7c5c7d7a20c032d91fc",
+      "bytes": 20449361,
+      "sha256": "41066e90fef1b9aea3c61511cfb6626fbc29f22b9ac535f3957554397bf9a6cb",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-PL/PL-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "EE": {
       "kind": "restrictions",
       "file": "EE-restrictions.zip",
       "bytes": 775539,
-      "sha256": "877191be98dc7069bd10db2f6d22475cbbd05bb73706170bea6079e98c318c42",
+      "sha256": "9c5ddb384d661fbaaa96f1fdc2b02f383a082034f7f452b2c867b6ed5d176b64",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-EE/EE-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "RO": {
       "kind": "restrictions",
@@ -2948,18 +2948,18 @@
     "ES": {
       "kind": "restrictions",
       "file": "ES-restrictions.zip",
-      "bytes": 32417261,
-      "sha256": "619208c91457d61da46e1498821a7bbfc71d012f80e3125faa437ccf7e74a421",
+      "bytes": 32427194,
+      "sha256": "d31130e6da54c6b0b3472734d71fdf2ee18547bb20dff6e47ff5a6df639a7e38",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-ES/ES-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-03"
     },
     "HU": {
       "kind": "restrictions",
       "file": "HU-restrictions.zip",
-      "bytes": 2787882,
-      "sha256": "71169948bf1fb3e339b18043204af5697ec8c312289e69e8e030be22faae1265",
+      "bytes": 2788086,
+      "sha256": "4810297583e22301bb52ec1068aa465fac4030aa5f8e5f6746fcdd1c88a3f03c",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-HU/HU-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "MT": {
       "kind": "restrictions",
@@ -2973,121 +2973,121 @@
       "kind": "restrictions",
       "file": "LT-restrictions.zip",
       "bytes": 582473,
-      "sha256": "ece2cf06b13573125a1bf9ed2abfd6bcad5e1553594ecf1b491835366ba0932a",
+      "sha256": "98d959b1aac5eec64db3a9ae81530e85e70dcc152d5f3d93cbe097d69d218d30",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-LT/LT-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "CZ": {
       "kind": "restrictions",
       "file": "CZ-restrictions.zip",
-      "bytes": 7696993,
-      "sha256": "ca4371dec695e867316c035f84699026701d19e629af66ff6bdf118d30e5a6df",
+      "bytes": 7698989,
+      "sha256": "efb680eae2e353cc16ed540f037fe60aadec986586bccf7b8b6b03c0da67ede1",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-CZ/CZ-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "FR": {
       "kind": "restrictions",
       "file": "FR-restrictions.zip",
-      "bytes": 43915240,
-      "sha256": "49de554d36d17e93e8963ab471a0d400afb4eae6365af2344c3a1ea6f48e6be9",
+      "bytes": 43922865,
+      "sha256": "bbe85004aee4376c67d90bbdf1b91e9048e5ce236753377637caa2a4d0aa77b4",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-FR/FR-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "RS": {
       "kind": "restrictions",
       "file": "RS-restrictions.zip",
-      "bytes": 636923,
-      "sha256": "aa1b2b3e0c08909decc8b4baf25dc7e810692664d94335af25fc3f50ca3d3ddd",
+      "bytes": 632112,
+      "sha256": "cae73e4e1d124f972afb46907c66c4393c39b17e1ec8125451e7bff96e952192",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-RS/RS-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-03"
     },
     "MK": {
       "kind": "restrictions",
       "file": "MK-restrictions.zip",
-      "bytes": 263402,
-      "sha256": "9fa2a988fb968a04502d0cc541e99a277a83fcacaa8dd151d0c21f4e5b7c7c5b",
+      "bytes": 263401,
+      "sha256": "65ad580ca0633f3f4b2ab5b1187bd2804ec26741f0bee0cae8eeda60e27e82c5",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-MK/MK-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "GR": {
       "kind": "restrictions",
       "file": "GR-restrictions.zip",
-      "bytes": 2862065,
-      "sha256": "4ccda5d43af9abdd55e226ded4253433bcb241597660093b7e18e5b905b9d39f",
+      "bytes": 2862123,
+      "sha256": "46c55574138ed9807bbde79a5c4a79f0b3302555661b0657d5a72a9db3a07907",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-GR/GR-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "DE": {
       "kind": "restrictions",
       "file": "DE-restrictions.zip",
-      "bytes": 63579447,
-      "sha256": "9f1f9bfacb18dae5351bac53552772e9b8bd007438627011f5f56815d19a6303",
+      "bytes": 63580711,
+      "sha256": "e92cc93edc417c76b7f399af5e65f97716797f40247d33f645af353680eeadca",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-DE/DE-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "FI": {
       "kind": "restrictions",
       "file": "FI-restrictions.zip",
-      "bytes": 8046251,
-      "sha256": "3e4f67e32814e9129cedf977186cbde2812fce39c2638abc4569b73a4538ebd8",
+      "bytes": 8045930,
+      "sha256": "b90c106f2590ff4cc3233285dc250c00b1debe238ba0851949b45622724cc92a",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-FI/FI-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "MD": {
       "kind": "restrictions",
       "file": "MD-restrictions.zip",
-      "bytes": 232796,
-      "sha256": "1f518950c9b13b93ceb0c87e7c12732e2f7141502301ad66b2ffd1161de92791",
+      "bytes": 232630,
+      "sha256": "a65db7528f963ec4d9a243155e25d9354d8cb7b671955d55a5242b87be282842",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-MD/MD-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "IT": {
       "kind": "restrictions",
       "file": "IT-restrictions.zip",
-      "bytes": 37508666,
-      "sha256": "30db1abfdf3dc75808087553ae227676905d183d17f314138ce6d9de5777d8f9",
+      "bytes": 37510543,
+      "sha256": "394556eff5b8e92fe85e0a6ad2b5bb6df3cc1659c2f2e574357b85f47dcd794b",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-IT/IT-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "XK": {
       "kind": "restrictions",
       "file": "XK-restrictions.zip",
       "bytes": 107524,
-      "sha256": "c3ef549edf1983c379b297301ea992d9bcefbb6ffe7ffc2a368e90d4431d613b",
+      "sha256": "ba7270bf74acb07e122734536604ccbbec12674b82381d7e9b81428256b8c239",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-XK/XK-restrictions.zip",
-      "osmDate": "2026-11-30"
+      "osmDate": "2026-12-02"
     },
     "IS": {
       "kind": "restrictions",
       "file": "IS-restrictions.zip",
       "bytes": 509090,
-      "sha256": "c9904d6cf2f1d98703c1eb6d78b9d07c6bbc44c4f97a2567161715a2b417dacc",
+      "sha256": "775dc4a00fcf6242019fc70d126720cda024c595a16521106227e9e2398a336c",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-IS/IS-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "IE": {
       "kind": "restrictions",
       "file": "IE-restrictions.zip",
-      "bytes": 2498239,
-      "sha256": "22978096135bfa08fd93562fbc87d3e943ec906e1f9f6eded802bf25b5076c25",
+      "bytes": 2498860,
+      "sha256": "f6d88924b95fb9fbbc3a398e4cf6ff985feb351d7fea42e90d1f12466812e795",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-IE/IE-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "BA": {
       "kind": "restrictions",
       "file": "BA-restrictions.zip",
-      "bytes": 626977,
-      "sha256": "3a773ab193ad386e5b080441df1e13d7d3ec7a424271909cf2c8976afae36133",
+      "bytes": 626991,
+      "sha256": "ce300a8d7dbd8f831e82c2116d71603f0ad81bbb0d1b1d4992b0178b48d5ecd1",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-BA/BA-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-02"
     },
     "UA": {
       "kind": "restrictions",
       "file": "UA-restrictions.zip",
-      "bytes": 3467751,
-      "sha256": "429dc773cd11dc2e6b92f9966e6a76ad11db5489b503ea476f06329b50c41efc",
+      "bytes": 3468302,
+      "sha256": "57b54080e100e62a5b6ee27a96a4c8209b436a372d0eb4313ee0721e3167dd0b",
       "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/restrictions-UA/UA-restrictions.zip",
-      "osmDate": "2026-12-01"
+      "osmDate": "2026-12-03"
     }
   },
   "accessZones": {
