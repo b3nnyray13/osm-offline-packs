@@ -3091,11 +3091,11 @@
     }
   },
   "accessZones": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "zones": 542,
     "file": "access-zones-europe.geojson.gz",
-    "bytes": 554492,
-    "sha256": "4442d91adc613efece60c231c63d2e188730eeeb032c3c4aaf8f210b3fa14279",
+    "bytes": 554355,
+    "sha256": "91adae583584ca6f75047a0cb9090f9f4d58d2ae8bd4dc0ff2e09269c292fe10",
     "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/radars/access-zones-europe.geojson.gz",
     "license": "© OpenStreetMap contributors, ODbL 1.0"
   },
