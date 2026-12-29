@@ -2727,12 +2727,12 @@
     }
   },
   "radars": {
-    "date": "2026-12-28",
-    "cameras": 47894,
-    "hazards": 16274,
+    "date": "2026-12-29",
+    "cameras": 47909,
+    "hazards": 16280,
     "file": "radars-europe.geojson.gz",
-    "bytes": 1171639,
-    "sha256": "1eba0db648c2780d5d6c324c423934e45ca36dc78741f58f2bb879c30c82a258",
+    "bytes": 1172103,
+    "sha256": "3bbfc6f2f2816adf79a8fdf4b6ed6f5db64a31bb53b89d71e5ed50e87ec9a39e",
     "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/radars/radars-europe.geojson.gz",
     "license": "© OpenStreetMap contributors, ODbL 1.0"
   },
