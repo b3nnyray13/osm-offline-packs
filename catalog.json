@@ -48,8 +48,8 @@
       "title": "Andorra (toată țara)"
     },
     "AL": {
-      "version": "AL-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "AL-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "AL",
       "title": "Albania (toată țara)",
       "source": "https://download.geofabrik.de/europe/albania-latest.osm.pbf",
@@ -58,30 +58,30 @@
         {
           "kind": "map",
           "file": "AL.map.mbtiles",
-          "bytes": 69955584,
-          "sha256": "6d71066ab1bd341fee36d2e04d2091f8719e474873e3583c9ff6fc3bfea4da12",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AL-2026-11-30/AL.map.mbtiles"
+          "bytes": 70430720,
+          "sha256": "5f66fda72f5bb8b8e15c6eae2f9ef0e67bbd87e8dc2031118b3786b405f391fa",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AL-2026-12-31/AL.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "AL.valhalla.tar",
-          "bytes": 67870720,
-          "sha256": "7fabb947e108d5077e40931ac41b8e92ce7d7175ff1f044c10cbd4b6249f0a36",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AL-2026-11-30/AL.valhalla.tar"
+          "bytes": 68177920,
+          "sha256": "4791c4489f938276013e33009552e86eb9b0fe1152922b798766c63afd405cd1",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AL-2026-12-31/AL.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "AL.search.sqlite",
-          "bytes": 10678272,
-          "sha256": "e90f71dbf0c5c9eb327d4ee3de50016ddba608a384ebd0ef2a3b74dfd84215c1",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AL-2026-11-30/AL.search.sqlite"
+          "bytes": 10731520,
+          "sha256": "62e6a8edace3de4c89aa774cecc8a26de21bbfb691102213ace97640d93a119b",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AL-2026-12-31/AL.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "AL.pois.sqlite",
-          "bytes": 4075520,
-          "sha256": "d8aa47a168c290c0f2ef999720aa9613fe7b23169daf3f040a8698770f3d7b82",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AL-2026-11-30/AL.pois.sqlite"
+          "bytes": 4083712,
+          "sha256": "c6b96497fc5aa6ca728d129fffd4bea07a4f6f6f841f1427749f44dbedc4b63b",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AL-2026-12-31/AL.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -94,8 +94,8 @@
       ]
     },
     "AT": {
-      "version": "AT-2026-11-02",
-      "osmDate": "2026-11-02",
+      "version": "AT-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "AT",
       "title": "Austria (toată țara)",
       "source": "https://download.geofabrik.de/europe/austria-latest.osm.pbf",
@@ -104,30 +104,30 @@
         {
           "kind": "map",
           "file": "AT.map.mbtiles",
-          "bytes": 645828608,
-          "sha256": "7ac596991ddc00f36147b8eab76a89d7bf7821bad86c3fcaa241d97fd088c7d9",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AT-2026-11-02/AT.map.mbtiles"
+          "bytes": 648470528,
+          "sha256": "9eec7b6f945a2a6afac0f37346ed2ecaaac58b08c54f6964cbc04d4b05aba2c1",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AT-2026-12-31/AT.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "AT.valhalla.tar",
-          "bytes": 819845120,
-          "sha256": "5b30dacbfa41743fbaaa8b6164441aecfd1f2d5301e900fc8471eb450d4d5953",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AT-2026-11-02/AT.valhalla.tar"
+          "bytes": 825927680,
+          "sha256": "2b59f3a82b028647053b25725f9c5d655257c1350f14a9f735667f7aae25f528",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AT-2026-12-31/AT.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "AT.search.sqlite",
-          "bytes": 597495808,
-          "sha256": "7f47c712299d2f05eeb8f38a728152865f6597780a6756b790e5a1bc976a5cdd",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AT-2026-11-02/AT.search.sqlite"
+          "bytes": 598851584,
+          "sha256": "00f3321b0d2a64857a4ef086bc2c2efacc929b83d0bb22dc55a6a226593e637a",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AT-2026-12-31/AT.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "AT.pois.sqlite",
-          "bytes": 47345664,
-          "sha256": "2d98265690525597e0e7665dbcb7ae9cc1494b54aca3e9a39b6c5c8d33c5425c",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AT-2026-11-02/AT.pois.sqlite"
+          "bytes": 48091136,
+          "sha256": "e0a8eb5ea130ce4fc154f21015753e5b37d569bdfeba7318fe346dfb270309c2",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/AT-2026-12-31/AT.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -140,8 +140,8 @@
       ]
     },
     "BA": {
-      "version": "BA-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "BA-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "BA",
       "title": "Bosnia și Herțegovina",
       "source": "https://download.geofabrik.de/europe/bosnia-herzegovina-latest.osm.pbf",
@@ -150,30 +150,30 @@
         {
           "kind": "map",
           "file": "BA.map.mbtiles",
-          "bytes": 216875008,
-          "sha256": "b94adf42a434c9ba7ed84d2488fb42b07c95cee2e7041153d4370d98d89e0b04",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BA-2026-11-30/BA.map.mbtiles"
+          "bytes": 217948160,
+          "sha256": "40bcaf8a7d0d28fb2df445656588fed26fe580f69aa6182b170a97dedc5a483b",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BA-2026-12-31/BA.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "BA.valhalla.tar",
-          "bytes": 110878720,
-          "sha256": "cc6db4cd5afc806595a496d0e9a6dea55b100e94e845c64b617ff15650298a29",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BA-2026-11-30/BA.valhalla.tar"
+          "bytes": 111237120,
+          "sha256": "d253c87bd62e81d1d0bb0f7c92eee6038e97d8d5b38971a9ea3adff50db5b372",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BA-2026-12-31/BA.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "BA.search.sqlite",
-          "bytes": 60837888,
-          "sha256": "f8ce6c741386f5cc72f092d3d27fa168b75c6a633b9ac656e9647ad47fd58cc1",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BA-2026-11-30/BA.search.sqlite"
+          "bytes": 61063168,
+          "sha256": "0470c3df352a42e4eed14b467bb034dd3ac98ad822a308b96c957c2d00e16da1",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BA-2026-12-31/BA.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "BA.pois.sqlite",
-          "bytes": 2932736,
-          "sha256": "d2e5f8f312d6386d44f1fe223f0eac038f7fdca1867c3a50ada1c58fb127baff",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BA-2026-11-30/BA.pois.sqlite"
+          "bytes": 2949120,
+          "sha256": "b45d035b4df2ed478fe8dc6d09dd20cdbea784eb8f26865769aebccc3dc47f72",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BA-2026-12-31/BA.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -186,8 +186,8 @@
       ]
     },
     "BE": {
-      "version": "BE-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "BE-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "BE",
       "title": "Belgia (toată țara)",
       "source": "https://download.geofabrik.de/europe/belgium-latest.osm.pbf",
@@ -196,30 +196,30 @@
         {
           "kind": "map",
           "file": "BE.map.mbtiles",
-          "bytes": 442093568,
-          "sha256": "018d5c3613107320cc902a4aea46c890ac6e07ffc2e425cd17c5f9113774de63",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BE-2026-11-30/BE.map.mbtiles"
+          "bytes": 442843136,
+          "sha256": "3a746d5eb5567f6224129d228f979a7a51c76974c3a56fee19e0e7ae61020454",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BE-2026-12-31/BE.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "BE.valhalla.tar",
-          "bytes": 457472000,
-          "sha256": "325282f1c7e183a9f641973661522c56df5a9b01fee8c65208baca3293b0c003",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BE-2026-11-30/BE.valhalla.tar"
+          "bytes": 458547200,
+          "sha256": "1a204a84c55fee70253af540d9502da8ddc9a473135d07c29a9af1744f3ac127",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BE-2026-12-31/BE.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "BE.search.sqlite",
-          "bytes": 1261355008,
-          "sha256": "85753439a1fc23d3baa8038b7e27bf9f1c386c85dc9ad0f107fa334193e2c0f9",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BE-2026-11-30/BE.search.sqlite"
+          "bytes": 1263738880,
+          "sha256": "cf30ff67ef7884cc10acc6b59586738af19adac2483f923d2c2d05b22dbadc07",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BE-2026-12-31/BE.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "BE.pois.sqlite",
-          "bytes": 32600064,
-          "sha256": "59b999b7c5eef961e7d065395e9b6d3169134f5e7a2c7e2d79953415b4380cc9",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BE-2026-11-30/BE.pois.sqlite"
+          "bytes": 32800768,
+          "sha256": "421146e22a1f319b21eea69a454b44325220eb178d2e64e57f828f3379edf0fd",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BE-2026-12-31/BE.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -232,8 +232,8 @@
       ]
     },
     "BG": {
-      "version": "BG-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "BG-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "BG",
       "title": "Bulgaria (toată țara)",
       "source": "https://download.geofabrik.de/europe/bulgaria-latest.osm.pbf",
@@ -242,30 +242,30 @@
         {
           "kind": "map",
           "file": "BG.map.mbtiles",
-          "bytes": 254955520,
-          "sha256": "ce281b3227e8788b80fdc3417ef24ac0f7cdd731cd31044d69bc65712a79c870",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BG-2026-11-30/BG.map.mbtiles"
+          "bytes": 259207168,
+          "sha256": "f4bdcde1e45a10bf48319dc7424f6664c5670737f7fa406ea4ebde93af160e2f",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BG-2026-12-31/BG.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "BG.valhalla.tar",
-          "bytes": 237824000,
-          "sha256": "77a49b0c6458aa10aa254a0291747eab46a87653ebf49e7779a8518ddf16eda6",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BG-2026-11-30/BG.valhalla.tar"
+          "bytes": 239441920,
+          "sha256": "6a34396eab09d802dc35fce4eaa6cd9d81b5466bda4ad2b589bb28dd6cc1ad61",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BG-2026-12-31/BG.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "BG.search.sqlite",
-          "bytes": 74948608,
-          "sha256": "55a08ee4c8df3f8e1b3105f41ec62bc4271eeae0656ec1304faef8eff82bf5ce",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BG-2026-11-30/BG.search.sqlite"
+          "bytes": 75218944,
+          "sha256": "e283263662b89229ce6716d953727b54881269d8f53b3acc394b218714864e14",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BG-2026-12-31/BG.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "BG.pois.sqlite",
-          "bytes": 8163328,
-          "sha256": "406841c3fc478020aa6e1455a30c2df1b95e052ad37719bc2d3e96abdef00ac0",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BG-2026-11-30/BG.pois.sqlite"
+          "bytes": 8237056,
+          "sha256": "bbd97f070fd42f815999c714137ff07e2e6e273562ba34f163c266d63f6b6df3",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BG-2026-12-31/BG.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -278,8 +278,8 @@
       ]
     },
     "BY": {
-      "version": "BY-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "BY-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "BY",
       "title": "Belarus (toată țara)",
       "source": "https://download.geofabrik.de/europe/belarus-latest.osm.pbf",
@@ -288,30 +288,30 @@
         {
           "kind": "map",
           "file": "BY.map.mbtiles",
-          "bytes": 606638080,
-          "sha256": "881dbc3ca62bc34ca2bdd23102a736640c77e991f3749989acd62db74acfbcdb",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BY-2026-11-30/BY.map.mbtiles"
+          "bytes": 608407552,
+          "sha256": "c0e83f24ee52cfe6932a090dbaff48dbc8f60e3cd139a9b61381e85c0e3f80b8",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BY-2026-12-31/BY.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "BY.valhalla.tar",
-          "bytes": 385228800,
-          "sha256": "0d54d9a3339893286e8cf27ffdafc43bfe8e905bbdd297d63739cf80920e2dad",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BY-2026-11-30/BY.valhalla.tar"
+          "bytes": 386181120,
+          "sha256": "5e1418aa4da23c5ecee66401d1ec43badd2e10d181e7e5bec2dae16a2b2e1338",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BY-2026-12-31/BY.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "BY.search.sqlite",
-          "bytes": 409718784,
-          "sha256": "fd1a3c3c71adeb4fbdddcd10ef0b17014e3f5afce247081bdfbe4013731d62a1",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BY-2026-11-30/BY.search.sqlite"
+          "bytes": 410222592,
+          "sha256": "b2ea4ad32f094a25a575ac16dfb362283f99c019792c27f17a4607fbe0330bfa",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BY-2026-12-31/BY.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "BY.pois.sqlite",
-          "bytes": 17473536,
-          "sha256": "a7e368df6c418db99bf9ec54786695e1c9a8ac9cb7b54cefba3e70191027b5c6",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BY-2026-11-30/BY.pois.sqlite"
+          "bytes": 17563648,
+          "sha256": "01c07bc0c6a984f5cf1d023f33dfcc86a08d40232ad073028c4bc99bdccf3abc",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/BY-2026-12-31/BY.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -324,8 +324,8 @@
       ]
     },
     "CH": {
-      "version": "CH-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "CH-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "CH",
       "title": "Elveția și Liechtenstein",
       "source": "https://download.geofabrik.de/europe/switzerland-latest.osm.pbf https://download.geofabrik.de/europe/liechtenstein-latest.osm.pbf",
@@ -334,30 +334,30 @@
         {
           "kind": "map",
           "file": "CH.map.mbtiles",
-          "bytes": 370126848,
-          "sha256": "1e25ae63f984365db25f107cc4eebc6adcd19ae1bf208ab5da8684f479d1ff5b",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CH-2026-11-30/CH.map.mbtiles"
+          "bytes": 371007488,
+          "sha256": "7c1b8b593223c922c649549213c96f9e4a340837e734d34059f602eb1772468a",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CH-2026-12-31/CH.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "CH.valhalla.tar",
-          "bytes": 648601600,
-          "sha256": "4eb7c07b3bc95daa9be14742ebc3ebf7da240649deb70da6fcd0c26ad0e7db91",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CH-2026-11-30/CH.valhalla.tar"
+          "bytes": 651397120,
+          "sha256": "9a9290f1602382127e2bb554c1df7c65dba77511e8c11b5e71e081d75c30cac2",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CH-2026-12-31/CH.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "CH.search.sqlite",
-          "bytes": 604491776,
-          "sha256": "a7239cf85ec848b98f6c5ba9b85794f62d7ede185e190e19fc1491f57282d937",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CH-2026-11-30/CH.search.sqlite"
+          "bytes": 607318016,
+          "sha256": "c80e1dc1f0240ed293fe32b83d0ca3004ea1db31d0a32e35d4eb986fcfca89e0",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CH-2026-12-31/CH.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "CH.pois.sqlite",
-          "bytes": 40534016,
-          "sha256": "56a0523d864cfb1543efc2e5252d834146b8624bf1608eddb057edb4e309a704",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CH-2026-11-30/CH.pois.sqlite"
+          "bytes": 40792064,
+          "sha256": "9b7b26d34e42f0fd88d24e3ce02270a5422326183a7210a54a85ec8d45e2ab31",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CH-2026-12-31/CH.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -370,8 +370,8 @@
       ]
     },
     "CY": {
-      "version": "CY-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "CY-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "CY",
       "title": "Cipru (toată țara)",
       "source": "https://download.geofabrik.de/europe/cyprus-latest.osm.pbf",
@@ -380,30 +380,30 @@
         {
           "kind": "map",
           "file": "CY.map.mbtiles",
-          "bytes": 39448576,
-          "sha256": "271fe8ea5a6d46ab7045027325bba93f7118f811500eced6eab4aaffc5a6f292",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CY-2026-11-30/CY.map.mbtiles"
+          "bytes": 39530496,
+          "sha256": "d4dee9f871fa17ab42b1618b390fd7f52f347948d8425ca6306d4995184a2d40",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CY-2026-12-31/CY.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "CY.valhalla.tar",
-          "bytes": 69877760,
-          "sha256": "daea32c1524924fc859f60a6352f873321ac50da1cdae4522986a084da8a038d",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CY-2026-11-30/CY.valhalla.tar"
+          "bytes": 70103040,
+          "sha256": "8abd6b67a07cc3e28bea3b893cca42559fadafb680e18e788d45dda604bac8dd",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CY-2026-12-31/CY.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "CY.search.sqlite",
-          "bytes": 15826944,
-          "sha256": "7ab65d04183f5df2bb10e6f1ec52be48df8bc9dc268866242bc600e00c4e62ff",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CY-2026-11-30/CY.search.sqlite"
+          "bytes": 15904768,
+          "sha256": "a547350e154a43762a9e03dd942efa9962ef74c004f8be48c893b5512417c74e",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CY-2026-12-31/CY.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "CY.pois.sqlite",
-          "bytes": 3219456,
-          "sha256": "4fcd5b1c86f5bbdf83a5f315e6509fa065833317a159520efc15a31f31bb1b6a",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CY-2026-11-30/CY.pois.sqlite"
+          "bytes": 3231744,
+          "sha256": "1ae37ba767009c10e7be7424815ca5f27bd3187b256f5801d39a134f4519d6e0",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CY-2026-12-31/CY.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -416,8 +416,8 @@
       ]
     },
     "CZ": {
-      "version": "CZ-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "CZ-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "CZ",
       "title": "Cehia (toată țara)",
       "source": "https://download.geofabrik.de/europe/czech-republic-latest.osm.pbf",
@@ -426,30 +426,30 @@
         {
           "kind": "map",
           "file": "CZ.map.mbtiles",
-          "bytes": 691023872,
-          "sha256": "66c5fc7917e5a5dd5fcdd9d7d6954abac389af1bb6689ed0b79242b6369884f9",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CZ-2026-11-30/CZ.map.mbtiles"
+          "bytes": 693231616,
+          "sha256": "40051a43a025a8e00ce4f6a54244edc305f750f149dfdb4940070a51f4efeb81",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CZ-2026-12-31/CZ.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "CZ.valhalla.tar",
-          "bytes": 643717120,
-          "sha256": "dcb6b9ab91f700e2880d5fa6e1c092ce45a5427a2cfb5d5353b8e42a7ca035df",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CZ-2026-11-30/CZ.valhalla.tar"
+          "bytes": 647321600,
+          "sha256": "5aa40321f11bed2c382ab34d65a2b96f9a28c83972e1bda901d07bc0c9f6d356",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CZ-2026-12-31/CZ.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "CZ.search.sqlite",
-          "bytes": 304689152,
-          "sha256": "68de6328d667a50947384357727b5e5e13e0b8b89346eab6c860605965c01b5a",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CZ-2026-11-30/CZ.search.sqlite"
+          "bytes": 305872896,
+          "sha256": "610251fc5915a6d43b625ed97d4ef5ea36ba3ccb60dcbd4fb3c3259678d3f094",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CZ-2026-12-31/CZ.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "CZ.pois.sqlite",
-          "bytes": 34738176,
-          "sha256": "d264e4fea995b28d402ff4727958e4142a9de305ec28cf8126c6231ceb419eb1",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CZ-2026-11-30/CZ.pois.sqlite"
+          "bytes": 35086336,
+          "sha256": "8aa307a3f7a8677ef0c8708a4203f2310c53bc30183d772e586b2dc46e0e6d47",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/CZ-2026-12-31/CZ.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -462,8 +462,8 @@
       ]
     },
     "DE-NO": {
-      "version": "DE-NO-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "DE-NO-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "DE",
       "title": "Germania Nord (Niedersachsen, Schleswig-Holstein, Hamburg, Bremen, Mecklenburg-Vorpommern)",
       "source": "https://download.geofabrik.de/europe/germany/niedersachsen-latest.osm.pbf https://download.geofabrik.de/europe/germany/schleswig-holstein-latest.osm.pbf https://download.geofabrik.de/europe/germany/hamburg-latest.osm.pbf https://download.geofabrik.de/europe/germany/bremen-latest.osm.pbf https://download.geofabrik.de/europe/germany/mecklenburg-vorpommern-latest.osm.pbf",
@@ -472,30 +472,30 @@
         {
           "kind": "map",
           "file": "DE-NO.map.mbtiles",
-          "bytes": 793886720,
-          "sha256": "dad800267225201dc0f4511985725b8f3ba90a4dccbdb307befa029c04891a1e",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-NO-2026-11-30/DE-NO.map.mbtiles"
+          "bytes": 795627520,
+          "sha256": "97fcfabb185b8c9668cfb25e8a2f6f53e650b4981009cf90a643207d251268f4",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-NO-2026-12-31/DE-NO.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "DE-NO.valhalla.tar",
-          "bytes": 897024000,
-          "sha256": "f2bf39a851b86aca94888b05e8b5bd6eda6a741e2426820b434b59f694d423fc",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-NO-2026-11-30/DE-NO.valhalla.tar"
+          "bytes": 900034560,
+          "sha256": "e413ae098a458c4ecc33c2140ade14a79a5e61bd728ef6f0c304a75f4c0e8af6",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-NO-2026-12-31/DE-NO.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "DE-NO.search.sqlite",
-          "bytes": 1163956224,
-          "sha256": "c67d033affd0122607953775b2ebd561801eccb5c392123828ea36796779d601",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-NO-2026-11-30/DE-NO.search.sqlite"
+          "bytes": 1173794816,
+          "sha256": "bef382c771cae10537afc21b0be951720bd1ae9d327e733c518639136bfdf2f0",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-NO-2026-12-31/DE-NO.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "DE-NO.pois.sqlite",
-          "bytes": 59719680,
-          "sha256": "ce43b595f0aee898d2b3499e5af0359d4ece7facdbe52411329376cd9209ceee",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-NO-2026-11-30/DE-NO.pois.sqlite"
+          "bytes": 60104704,
+          "sha256": "9803bdb32e3e72cce1d592ca931d4f74ce4e674abcc39b54633c84f9795de45e",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-NO-2026-12-31/DE-NO.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -554,8 +554,8 @@
       ]
     },
     "DE-SU": {
-      "version": "DE-SU-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "DE-SU-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "DE",
       "title": "Germania Sud (Bayern, Baden-Württemberg)",
       "source": "https://download.geofabrik.de/europe/germany/bayern-latest.osm.pbf https://download.geofabrik.de/europe/germany/baden-wuerttemberg-latest.osm.pbf",
@@ -564,30 +564,30 @@
         {
           "kind": "map",
           "file": "DE-SU.map.mbtiles",
-          "bytes": 1014915072,
-          "sha256": "66a46efb58f66bfde9a94700e3886720d3105a4d0c9ed889952d3a07712758bd",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-SU-2026-11-30/DE-SU.map.mbtiles"
+          "bytes": 1017311232,
+          "sha256": "3bd0db5facd55dcc4f22f07af3d774e4f624abf045924ec11ccc175a65c3d30c",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-SU-2026-12-31/DE-SU.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "DE-SU.valhalla.tar",
-          "bytes": 1739192320,
-          "sha256": "97d33aaa83840e1895ffafe2c7618ef8a163f90b246fa76d19462fdb2366bacf",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-SU-2026-11-30/DE-SU.valhalla.tar"
+          "bytes": 1745684480,
+          "sha256": "ae341dd7803cc8e91f3c33daa0a6c79c8b5d34e5dd8736f5aaa031e331825acc",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-SU-2026-12-31/DE-SU.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "DE-SU.search.sqlite",
-          "bytes": 1668157440,
-          "sha256": "c2a3f8873bb6cf8347b6014d982051489de5020d1bf52d94b001b68f71623648",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-SU-2026-11-30/DE-SU.search.sqlite"
+          "bytes": 1670991872,
+          "sha256": "b216b0ae1c7ee8df186b8c085ef195abb2c6c175524a021bd40b7ca46257722e",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-SU-2026-12-31/DE-SU.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "DE-SU.pois.sqlite",
-          "bytes": 105775104,
-          "sha256": "9748edd305a44659c9e28cc77c6b37d12d44cdc735f70434ef5b0df217ce866c",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-SU-2026-11-30/DE-SU.pois.sqlite"
+          "bytes": 106860544,
+          "sha256": "6aa2f8a37cab8bd61541d5bab8a4d69dc81237500c0b08a9623231d71765f637",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-SU-2026-12-31/DE-SU.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -600,8 +600,8 @@
       ]
     },
     "DE-WE": {
-      "version": "DE-WE-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "DE-WE-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "DE",
       "title": "Germania Vest (Nordrhein-Westfalen, Hessen, Rheinland-Pfalz, Saarland)",
       "source": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen-latest.osm.pbf https://download.geofabrik.de/europe/germany/hessen-latest.osm.pbf https://download.geofabrik.de/europe/germany/rheinland-pfalz-latest.osm.pbf https://download.geofabrik.de/europe/germany/saarland-latest.osm.pbf",
@@ -610,34 +610,34 @@
         {
           "kind": "map",
           "file": "DE-WE.map.mbtiles",
-          "bytes": 962478080,
-          "sha256": "4fdf7d06dd357ec0b07a83d8c92ca65db72b8f2cdac3b4fd64da08275e1de0b3",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-11-30/DE-WE.map.mbtiles"
+          "bytes": 964743168,
+          "sha256": "e52ee7bb66fd4eb04225481d60af898ad63d03001d2a3609ac32aadf0b427a49",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-12-31/DE-WE.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "DE-WE.valhalla.tar",
-          "bytes": 1537751040,
-          "sha256": "14a857ec23008522a0ec183bf84d279d6bcca792d1ea8d37d7db0704965d0690",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-11-30/DE-WE.valhalla.tar"
+          "bytes": 1540864000,
+          "sha256": "6c8ca5c337ec8493e2e249f34b3c7c0f96116d3cbff762980a142d9c13c4a281",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-12-31/DE-WE.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "DE-WE.search.sqlite",
-          "bytes": 2369306624,
-          "sha256": "ba072034c80597d32b3d5a716ec388c21664d5e479c867dd40ee0d18f082772d",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-11-30/DE-WE.search.sqlite.000",
+          "bytes": 2381193216,
+          "sha256": "5b168bf16e89dba280ffe82836f4c2abaf8c0afa5b9a7f2e94f600fce649e5ff",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-12-31/DE-WE.search.sqlite.000",
           "chunks": [
             {
-              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-11-30/DE-WE.search.sqlite.000",
+              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-12-31/DE-WE.search.sqlite.000",
               "bytes": 1992294400,
-              "sha256": "2b7d6079a04334fc210d4b7a84cb5368811d2c886764e0cb9dc2380704660c18",
+              "sha256": "b7259620a48ef70b431e0f9464c7ddf1ea21174728320401a011b26c95d86c51",
               "file": "DE-WE.search.sqlite.000"
             },
             {
-              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-11-30/DE-WE.search.sqlite.001",
-              "bytes": 377012224,
-              "sha256": "6f19db5235130e375230bde0a0017d7a82935c5976c0277962ebdfa483492a7c",
+              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-12-31/DE-WE.search.sqlite.001",
+              "bytes": 388898816,
+              "sha256": "0cf9426c2372fc52a9be756f426800b8285da3985ab36e05a0e373f3051b7268",
               "file": "DE-WE.search.sqlite.001"
             }
           ]
@@ -645,9 +645,9 @@
         {
           "kind": "pois",
           "file": "DE-WE.pois.sqlite",
-          "bytes": 112865280,
-          "sha256": "66c28c2bde456e96aa35ce2774e8a61a64ece8c27b7e0c978d0bb8c35aefe9fd",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-11-30/DE-WE.pois.sqlite"
+          "bytes": 113680384,
+          "sha256": "46ee5550086dd140b198cf6fb6b7edfa7527f0c0d25810201b5a1240e9436da0",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DE-WE-2026-12-31/DE-WE.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -660,8 +660,8 @@
       ]
     },
     "DK": {
-      "version": "DK-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "DK-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "DK",
       "title": "Danemarca (toată țara)",
       "source": "https://download.geofabrik.de/europe/denmark-latest.osm.pbf",
@@ -670,30 +670,30 @@
         {
           "kind": "map",
           "file": "DK.map.mbtiles",
-          "bytes": 376508416,
-          "sha256": "4ebd57ea2e981a84fc2b4d2c6fdf296a08ed8c436999a8b87377dc2b6fe2cf58",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DK-2026-11-30/DK.map.mbtiles"
+          "bytes": 377122816,
+          "sha256": "0e48587b936d984985ee47fef9387b3d08d4dfeb3d39b4a528028b14ca3c76d7",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DK-2026-12-31/DK.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "DK.valhalla.tar",
-          "bytes": 531568640,
-          "sha256": "eedd43aebc3c83b96c170fd60d09b0af811a514e929257ea579f0cc965272d71",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DK-2026-11-30/DK.valhalla.tar"
+          "bytes": 536770560,
+          "sha256": "2cec89376a3f485c01d4da8ebc5d0bdf17408e8f69f396fefbf283e621e9a7da",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DK-2026-12-31/DK.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "DK.search.sqlite",
-          "bytes": 419352576,
-          "sha256": "0279aa32b36ec43b1c2daa8be55af0250eb5dc006af722a9757e7896924cfd82",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DK-2026-11-30/DK.search.sqlite"
+          "bytes": 419528704,
+          "sha256": "38972049b8663eaa955ff0e256a1ca426d40d087f5576d67dd2c6ee18476e475",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DK-2026-12-31/DK.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "DK.pois.sqlite",
-          "bytes": 25919488,
-          "sha256": "f0ee8baba01f99c6e1ec98c8202fca2d13027d11204c8e5fb5ed1acd6ee1be2e",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DK-2026-11-30/DK.pois.sqlite"
+          "bytes": 26275840,
+          "sha256": "034aab0d1e313befe4eeafaf80bb5bc55bf975fe540322bc6d3f5adc60ab45b2",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/DK-2026-12-31/DK.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -706,8 +706,8 @@
       ]
     },
     "EE": {
-      "version": "EE-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "EE-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "EE",
       "title": "Estonia (toată țara)",
       "source": "https://download.geofabrik.de/europe/estonia-latest.osm.pbf",
@@ -716,30 +716,30 @@
         {
           "kind": "map",
           "file": "EE.map.mbtiles",
-          "bytes": 177954816,
-          "sha256": "267df380ef93355666866d040a5dcbc9ce5f94dae6cfef93cdd6314f29fb12b5",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/EE-2026-11-30/EE.map.mbtiles"
+          "bytes": 178720768,
+          "sha256": "04ffc8e4088a6296bfc009546e8cf0bf585ecc3dde1a92513d98f22654443c51",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/EE-2026-12-31/EE.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "EE.valhalla.tar",
-          "bytes": 130959360,
-          "sha256": "cff28528bd9b6932cae12246d415e3518fd66265e6acf30d9c8d001ddf681076",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/EE-2026-11-30/EE.valhalla.tar"
+          "bytes": 131891200,
+          "sha256": "a0e4bacdc3028b4006217cdccda3cc7a6faeefa0076bdc7c08f9c658cfc725e4",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/EE-2026-12-31/EE.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "EE.search.sqlite",
           "bytes": 126144512,
-          "sha256": "be906e5cd36c55b26be03c2208a52d54351c3cce79c8399d4bde731440ce53a3",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/EE-2026-11-30/EE.search.sqlite"
+          "sha256": "e3c78a1da23882f0e9c444b087c8d10d4e3295186e4a1595243b28b56e78fc45",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/EE-2026-12-31/EE.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "EE.pois.sqlite",
-          "bytes": 4464640,
-          "sha256": "537b3994d0e78de5fee4b3fd2706d4ef7fc941509a799f5bd9b430b7b14ce651",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/EE-2026-11-30/EE.pois.sqlite"
+          "bytes": 4493312,
+          "sha256": "04d2b4d7be86324b8426f60fc5610a7404c97dff720599e45d1320021e8990f8",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/EE-2026-12-31/EE.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -1028,8 +1028,8 @@
       ]
     },
     "FI": {
-      "version": "FI-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "FI-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "FI",
       "title": "Finlanda (toată țara)",
       "source": "https://download.geofabrik.de/europe/finland-latest.osm.pbf",
@@ -1038,30 +1038,30 @@
         {
           "kind": "map",
           "file": "FI.map.mbtiles",
-          "bytes": 1266814976,
-          "sha256": "58b80599e637ac36603d1e6f121a701b6fd04928dcae13242e1e8266f3d26bcc",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/FI-2026-11-30/FI.map.mbtiles"
+          "bytes": 1272393728,
+          "sha256": "f4ad66481307b50161ffd3bbe26df00fba1420963c23ad562a915138cecc8c44",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/FI-2026-12-31/FI.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "FI.valhalla.tar",
-          "bytes": 833054720,
-          "sha256": "6be989dd082993dba18cf805f2793637a0c278440612d1e8a984c2a6547e2558",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/FI-2026-11-30/FI.valhalla.tar"
+          "bytes": 837601280,
+          "sha256": "18112faa8b7749e011faf2b2f73a4c1d9b911c7c7486cfde3eb4c368054aea6b",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/FI-2026-12-31/FI.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "FI.search.sqlite",
-          "bytes": 324706304,
-          "sha256": "8a934a62e1e16149b11fd1aa45c4f5b8798706f9b2589d401aa26a1a56e4bab8",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/FI-2026-11-30/FI.search.sqlite"
+          "bytes": 326529024,
+          "sha256": "531ff5cd336e7d1d05ad3fb720efef0f7b4e6133e9d46d47c63e5e955453f6ca",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/FI-2026-12-31/FI.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "FI.pois.sqlite",
-          "bytes": 23220224,
-          "sha256": "6e133946b3e1b82cd20a856df02e2e792a99372f5894eb076a269080c5235652",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/FI-2026-11-30/FI.pois.sqlite"
+          "bytes": 23408640,
+          "sha256": "63e8f56a54e402c60dcd74142ef142fb793aac01cddc0fa48a5acf863efb317f",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/FI-2026-12-31/FI.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -1258,8 +1258,8 @@
       ]
     },
     "GB-EN": {
-      "version": "GB-EN-2026-11-02",
-      "osmDate": "2026-11-02",
+      "version": "GB-EN-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "GB",
       "title": "Marea Britanie – Anglia",
       "source": "https://download.geofabrik.de/europe/united-kingdom/england-latest.osm.pbf",
@@ -1268,27 +1268,27 @@
         {
           "kind": "map",
           "file": "GB-EN.map.mbtiles",
-          "bytes": 1219117056,
-          "sha256": "9ad664d1384911c5aa57b397fdee07e2bc104debceffc628f602617f38a1cf23",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-11-02/GB-EN.map.mbtiles"
+          "bytes": 1228103680,
+          "sha256": "55b099eddb34aa9b9f660d26894ec446c8553f7c2548c63749199de76195565a",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-12-31/GB-EN.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "GB-EN.valhalla.tar",
-          "bytes": 2183116800,
-          "sha256": "7d743eaff5eab8a9f5a9cafda812aa74c7a5ffb30b42671b9831249627e198c5",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-11-02/GB-EN.valhalla.tar.000",
+          "bytes": 2199623680,
+          "sha256": "8ca4e8b336bffc1f5ad2658d49c1e4e451ef2623e7303e3985f8798db7e93cc3",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-12-31/GB-EN.valhalla.tar.000",
           "chunks": [
             {
-              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-11-02/GB-EN.valhalla.tar.000",
+              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-12-31/GB-EN.valhalla.tar.000",
               "bytes": 1992294400,
-              "sha256": "b992e4d233232b349f26feeb2967e3502528a6b5c798faa518aa7099bf93dbd8",
+              "sha256": "91c0be556a38c3d923c19af45250efa07f2f9413a2f4603b58834060b40f966e",
               "file": "GB-EN.valhalla.tar.000"
             },
             {
-              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-11-02/GB-EN.valhalla.tar.001",
-              "bytes": 190822400,
-              "sha256": "b8e8c509fb877123e371dd129ab96db98a9f51dd96c8bc9afa3bfda7877da2ab",
+              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-12-31/GB-EN.valhalla.tar.001",
+              "bytes": 207329280,
+              "sha256": "c1a6c245e4c58f9485a2cc67705fae0f601dd17a6c40d897d6491b868c32b66d",
               "file": "GB-EN.valhalla.tar.001"
             }
           ]
@@ -1296,16 +1296,16 @@
         {
           "kind": "search",
           "file": "GB-EN.search.sqlite",
-          "bytes": 1514090496,
-          "sha256": "b27b25de248974bd714ae69c057de66ffd7f4c34661b1eb528526bc725805938",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-11-02/GB-EN.search.sqlite"
+          "bytes": 1549168640,
+          "sha256": "376b899bb35b4f369ec0c8f17079f821d05c7ffa9fdc2d934339fe51687b08ee",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-12-31/GB-EN.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "GB-EN.pois.sqlite",
-          "bytes": 124035072,
-          "sha256": "345d55d66d7ae7a624c3b16644db1fc3aa5db0cab440f699f99a3da77b2dcd93",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-11-02/GB-EN.pois.sqlite"
+          "bytes": 126504960,
+          "sha256": "ef4114c7b06118b6b6ee24ea084c77bd03c0f00c4119649bdaa07e5c5d47b353",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-EN-2026-12-31/GB-EN.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -1318,8 +1318,8 @@
       ]
     },
     "GB-SW": {
-      "version": "GB-SW-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "GB-SW-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "GB",
       "title": "Marea Britanie – Scoția și Țara Galilor",
       "source": "https://download.geofabrik.de/europe/united-kingdom/scotland-latest.osm.pbf https://download.geofabrik.de/europe/united-kingdom/wales-latest.osm.pbf",
@@ -1328,30 +1328,30 @@
         {
           "kind": "map",
           "file": "GB-SW.map.mbtiles",
-          "bytes": 708452352,
-          "sha256": "3f8e81b831dde3ebe7bb49b8d114361cce9d164c81ea3d63902a549b49aa6935",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-SW-2026-11-30/GB-SW.map.mbtiles"
+          "bytes": 709685248,
+          "sha256": "eafa84c993c00136e9a2bbbf98fa64db177592f29bbd9aa9f48e2353fd5fa4b1",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-SW-2026-12-31/GB-SW.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "GB-SW.valhalla.tar",
-          "bytes": 482314240,
-          "sha256": "fd74b94bec9e182dcbcb17f488fc8c64ac8cd48f3915d57299c6c25230b04b3e",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-SW-2026-11-30/GB-SW.valhalla.tar"
+          "bytes": 484024320,
+          "sha256": "499d633369404231cfd7d4792154cb5da9f548a370e1ad4088cbec1e6886a467",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-SW-2026-12-31/GB-SW.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "GB-SW.search.sqlite",
-          "bytes": 208384000,
-          "sha256": "44520e1d81976d79f00e738ee9e7e8517ca2fa1c1bbe6d3dc7075980693a821d",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-SW-2026-11-30/GB-SW.search.sqlite"
+          "bytes": 207257600,
+          "sha256": "dc371b7571d74224e16856b1a940d0cdd234381abd612264ce05c040ed06f539",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-SW-2026-12-31/GB-SW.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "GB-SW.pois.sqlite",
-          "bytes": 25309184,
-          "sha256": "b77f9c69314e29febdf788474c6701ad991b0cd2651eedb18535d87af8a38b06",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-SW-2026-11-30/GB-SW.pois.sqlite"
+          "bytes": 25391104,
+          "sha256": "2477482f0cccf999132564371b0b6adc91127bbd3b68a481bc1641d10db14ef4",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GB-SW-2026-12-31/GB-SW.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -1364,8 +1364,8 @@
       ]
     },
     "GR": {
-      "version": "GR-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "GR-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "GR",
       "title": "Grecia (toată țara)",
       "source": "https://download.geofabrik.de/europe/greece-latest.osm.pbf",
@@ -1374,30 +1374,30 @@
         {
           "kind": "map",
           "file": "GR.map.mbtiles",
-          "bytes": 384266240,
-          "sha256": "4f1e21f3ced16c7cd72f13b55675921896fb936ab6295a6daf494970c44e06b1",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GR-2026-11-30/GR.map.mbtiles"
+          "bytes": 385183744,
+          "sha256": "e9212f78980b2b40ddf50245b2f22f57a118e820c9a1df949c83162f5db34ecb",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GR-2026-12-31/GR.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "GR.valhalla.tar",
-          "bytes": 551342080,
-          "sha256": "d971e6b35abe98dcd072158d96e063b9c9e3f639166cea1fd9ef9ff3ea8a5c4d",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GR-2026-11-30/GR.valhalla.tar"
+          "bytes": 552181760,
+          "sha256": "f4e61f9433df09995e302e5bdc9d3dc689c16a2c15d0e345e7c45a4dfd0226c9",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GR-2026-12-31/GR.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "GR.search.sqlite",
-          "bytes": 84484096,
-          "sha256": "e1ca239bdac00ec9b583047b9c320d3d581778fed8259e87ed69fc177ba7568a",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GR-2026-11-30/GR.search.sqlite"
+          "bytes": 84762624,
+          "sha256": "6e638e7e946f8b8d372c09b45dc245e0f056acfa9520f4431024d05c065d2dae",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GR-2026-12-31/GR.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "GR.pois.sqlite",
-          "bytes": 21643264,
-          "sha256": "04bad636abb81824e2fe707ac342619cab90bff0260967a66af79a388b2b3f80",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GR-2026-11-30/GR.pois.sqlite"
+          "bytes": 21757952,
+          "sha256": "a2d27a501df3834de2304533afb707a4bf68013f6c0777a912ca76fbad059caa",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/GR-2026-12-31/GR.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -1410,8 +1410,8 @@
       ]
     },
     "HR": {
-      "version": "HR-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "HR-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "HR",
       "title": "Croația (toată țara)",
       "source": "https://download.geofabrik.de/europe/croatia-latest.osm.pbf",
@@ -1420,30 +1420,30 @@
         {
           "kind": "map",
           "file": "HR.map.mbtiles",
-          "bytes": 248676352,
-          "sha256": "4ac193eb8f33c3328bfbe207e93a23ca22040ac357a8eb5db55875985442b2c2",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/HR-2026-11-30/HR.map.mbtiles"
+          "bytes": 249278464,
+          "sha256": "f2d2e79ee0edbe678d407d6a89b7f03c481d5ae96acf753097fcb76fc69c7f6e",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/HR-2026-12-31/HR.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "HR.valhalla.tar",
-          "bytes": 213985280,
-          "sha256": "4f624284f389d1d8986358411282818eec4b97a1d7af8724782b77d7360750d6",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/HR-2026-11-30/HR.valhalla.tar"
+          "bytes": 214917120,
+          "sha256": "ba65b48a84c646e12a491e91ca79a6c2bc3a1ff13d5ddf3d35ba81970ce4ffd7",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/HR-2026-12-31/HR.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "HR.search.sqlite",
-          "bytes": 79486976,
-          "sha256": "262c8bcdf9eb7b3470a2afb70694b2612c6bae60dc2b1102448ef810637cfe4c",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/HR-2026-11-30/HR.search.sqlite"
+          "bytes": 80089088,
+          "sha256": "480eae1ab220ee29abbf1f45dcd5311f26a74829fec6b79b8d6ac46a4e393968",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/HR-2026-12-31/HR.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "HR.pois.sqlite",
-          "bytes": 9572352,
-          "sha256": "813946958eda0a101775c931a2f0440dc223af1a894f728bafb3be69f7fe3b59",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/HR-2026-11-30/HR.pois.sqlite"
+          "bytes": 9641984,
+          "sha256": "1b3d4df7bd6cbf6cd3952947225e83be637fc2c8fe0c97874e40bff6029d3cf6",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/HR-2026-12-31/HR.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -1502,8 +1502,8 @@
       ]
     },
     "IE": {
-      "version": "IE-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "IE-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "IE",
       "title": "Irlanda și Irlanda de Nord",
       "source": "https://download.geofabrik.de/europe/ireland-and-northern-ireland-latest.osm.pbf",
@@ -1512,30 +1512,30 @@
         {
           "kind": "map",
           "file": "IE.map.mbtiles",
-          "bytes": 379416576,
-          "sha256": "498327c6ecf9de35b6141e78f5e26939059e0faea0624267c3955e2860584a54",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/IE-2026-11-30/IE.map.mbtiles"
+          "bytes": 380858368,
+          "sha256": "f7b5c9241cd8f73037eb353d9033fa4e398864cf9770b0db2d6741cd20462e08",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/IE-2026-12-31/IE.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "IE.valhalla.tar",
-          "bytes": 558755840,
-          "sha256": "cf07c37a950da3465ddcf69162450092c5691c046781de25269e18445f538137",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/IE-2026-11-30/IE.valhalla.tar"
+          "bytes": 564275200,
+          "sha256": "2aae0e97b9f4613da73b4870886eb889b6b85670e9ac99edfec804a67448836f",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/IE-2026-12-31/IE.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "IE.search.sqlite",
-          "bytes": 169566208,
-          "sha256": "ae8239f5af2bad62a9fb1cd199e9b7e1ce86e8dc4ad6b63a933bdba5a3235614",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/IE-2026-11-30/IE.search.sqlite"
+          "bytes": 170549248,
+          "sha256": "f0564ec5f9f5ea95e54c413021d79d3d5db7f5de142d94446a0cd77da8c6d353",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/IE-2026-12-31/IE.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "IE.pois.sqlite",
-          "bytes": 21483520,
-          "sha256": "443fb6527097edff4f2491be38ace86006a8c6a23e256b2770fa86dc16ed004d",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/IE-2026-11-30/IE.pois.sqlite"
+          "bytes": 21766144,
+          "sha256": "5dd9e0bf57e500bb91fe6875e0e5ae87bd83fca1df0992ff67cbd28da5f6d78d",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/IE-2026-12-31/IE.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -1824,8 +1824,8 @@
       ]
     },
     "LT": {
-      "version": "LT-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "LT-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "LT",
       "title": "Lituania (toată țara)",
       "source": "https://download.geofabrik.de/europe/lithuania-latest.osm.pbf",
@@ -1834,30 +1834,30 @@
         {
           "kind": "map",
           "file": "LT.map.mbtiles",
-          "bytes": 309092352,
-          "sha256": "2f93884047e3621c73694d13c409ab0262333c5baa9d837152c222a76c835b73",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LT-2026-11-30/LT.map.mbtiles"
+          "bytes": 309686272,
+          "sha256": "bc5d7347b8793845e8154ed33b98604e5cb7ee21192b3aafcfde63e17e9ca912",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LT-2026-12-31/LT.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "LT.valhalla.tar",
-          "bytes": 206602240,
-          "sha256": "b491497404b9a19d41bf20c0150774f454f2491bfd6f74a59b3e35cac8296028",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LT-2026-11-30/LT.valhalla.tar"
+          "bytes": 207534080,
+          "sha256": "188fb1222b0a61ef9dd3c89fcf2067cc43800a7f3bae38f5703d066e6b77dce0",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LT-2026-12-31/LT.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "LT.search.sqlite",
-          "bytes": 277532672,
-          "sha256": "a80bc9bf3b399a9478e43d9f1394d5beae44ece8dea67cf15a3cd86dd9e45baa",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LT-2026-11-30/LT.search.sqlite"
+          "bytes": 279621632,
+          "sha256": "85371c681f13649f6872ae373a3c202c30dc1ddd80a21ce06b3af66d533b0f5a",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LT-2026-12-31/LT.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "LT.pois.sqlite",
-          "bytes": 5566464,
-          "sha256": "af15e8f96c7897ad6d153aba16288fab7cf33f9b6cfa8896d7efa9f8b17af60b",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LT-2026-11-30/LT.pois.sqlite"
+          "bytes": 5599232,
+          "sha256": "f43d5c4848bdaf2b2ab1b85a1a57d096f30bf847d00212d23230bdb36e45cf93",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LT-2026-12-31/LT.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -1916,8 +1916,8 @@
       ]
     },
     "LV": {
-      "version": "LV-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "LV-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "LV",
       "title": "Letonia (toată țara)",
       "source": "https://download.geofabrik.de/europe/latvia-latest.osm.pbf",
@@ -1926,30 +1926,30 @@
         {
           "kind": "map",
           "file": "LV.map.mbtiles",
-          "bytes": 218128384,
-          "sha256": "c2dc1722fb6dfb3c68753c8cb05ebdaaef5404663d31f38d1824bdde6292fbe3",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LV-2026-11-30/LV.map.mbtiles"
+          "bytes": 218361856,
+          "sha256": "1bd1fd0207ef9664764711c2def1944e0331999472fde3733c05c3e91364032b",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LV-2026-12-31/LV.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "LV.valhalla.tar",
-          "bytes": 180930560,
-          "sha256": "22622692863b18f7e86e4ee6d53560dad1f62f7aa685358fc99bfa63ac98283a",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LV-2026-11-30/LV.valhalla.tar"
+          "bytes": 181514240,
+          "sha256": "e25a3bf805fc6b5ef84aecedb0268ea3c841eceb1c39f1f7fdd60e4da4b5d39e",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LV-2026-12-31/LV.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "LV.search.sqlite",
-          "bytes": 106356736,
-          "sha256": "a791b6e07e79b0ee04b36283de510b3816ce9121bbe012065e2459f198ee699c",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LV-2026-11-30/LV.search.sqlite"
+          "bytes": 106463232,
+          "sha256": "dde949c912c1ade2d06700eeb219d0b6d733850e1ef6f409f8ef50d85ee1e444",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LV-2026-12-31/LV.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "LV.pois.sqlite",
-          "bytes": 5111808,
-          "sha256": "71b3e024b2ee5a917277a76a195509755b4ef3b234eb2d63c0d83af421584a4e",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LV-2026-11-30/LV.pois.sqlite"
+          "bytes": 5120000,
+          "sha256": "b763791dd865c0f9dc6d1b58a89deda04956863626e37a1bd2e57745cf4ed054",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/LV-2026-12-31/LV.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -1962,8 +1962,8 @@
       ]
     },
     "MC": {
-      "version": "MC-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "MC-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "MC",
       "title": "Monaco",
       "source": "https://download.geofabrik.de/europe/monaco-latest.osm.pbf",
@@ -1972,30 +1972,30 @@
         {
           "kind": "map",
           "file": "MC.map.mbtiles",
-          "bytes": 458752,
-          "sha256": "2033954b9aed7ef411c74e282e15d6f175f08e49b766edccc9958b00cff662b1",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MC-2026-11-30/MC.map.mbtiles"
+          "bytes": 466944,
+          "sha256": "409af2d1638aa60f048c42c7eed230b369f8099c51c9533cadec83b6519200bf",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MC-2026-12-31/MC.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "MC.valhalla.tar",
           "bytes": 1116160,
-          "sha256": "f7f4f236cc6a2869105713a3f2a9e8bb6bdf176c278487f032bb3c3ede30d271",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MC-2026-11-30/MC.valhalla.tar"
+          "sha256": "15c83e3b00a231ce50bcb49411fd1625625fd59ddc840349fc3b93b00860330a",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MC-2026-12-31/MC.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "MC.search.sqlite",
-          "bytes": 434176,
-          "sha256": "d5486545fc8ffe0303e27e168d57cbe5ade468d3a2b6dc178a45f58f8af83ee0",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MC-2026-11-30/MC.search.sqlite"
+          "bytes": 438272,
+          "sha256": "2859afb63896b475ae11ad4d00b8c805e97455488a2b6a8c833a6700c3669cd0",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MC-2026-12-31/MC.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "MC.pois.sqlite",
           "bytes": 126976,
-          "sha256": "6ade858a4f91ac6c7f8972da76445ea13f832fb749422d1269d95ee505011569",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MC-2026-11-30/MC.pois.sqlite"
+          "sha256": "f56f3c673a8dc46556b7686cc4fab1f5fe7cb61c4c943762a700bfa2f3636471",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MC-2026-12-31/MC.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2008,8 +2008,8 @@
       ]
     },
     "MD": {
-      "version": "MD-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "MD-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "MD",
       "title": "Moldova (toată țara)",
       "source": "https://download.geofabrik.de/europe/moldova-latest.osm.pbf",
@@ -2018,30 +2018,30 @@
         {
           "kind": "map",
           "file": "MD.map.mbtiles",
-          "bytes": 104706048,
-          "sha256": "45d9b8bafaf798a8c5c9940864a37e1a3b99b08cb4604ce402f6e0caa9e77007",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MD-2026-11-30/MD.map.mbtiles"
+          "bytes": 104898560,
+          "sha256": "0a71fd107655d297ebb7b235a8cd51b85e7c367ce0dac828d1a6efd51a1ed413",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MD-2026-12-31/MD.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "MD.valhalla.tar",
-          "bytes": 118743040,
-          "sha256": "0c9b36b3a0b01d9b1a24694d6451d934f9f306c48524c85e34f383267be9614e",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MD-2026-11-30/MD.valhalla.tar"
+          "bytes": 119040000,
+          "sha256": "89dc555289d1ecb872cb212840aeaf36c850d6d7dfe69003321e921070d1335d",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MD-2026-12-31/MD.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "MD.search.sqlite",
-          "bytes": 209436672,
-          "sha256": "9e28eb8493dc0b0973188bbd1197de3590364fa9f7bc94eeb1608bc6485bb16b",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MD-2026-11-30/MD.search.sqlite"
+          "bytes": 209453056,
+          "sha256": "d8eb0c9a1807d5eeeb01e095332b2ea2f226027226fbc240933753cc84a57e85",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MD-2026-12-31/MD.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "MD.pois.sqlite",
-          "bytes": 2781184,
-          "sha256": "1d9ab604b3a4efb09cd70c50c607303eed2a1bb5316a9f557bf08b29b396d66a",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MD-2026-11-30/MD.pois.sqlite"
+          "bytes": 2789376,
+          "sha256": "8dd56c6390bdb2e922c98e7632d53b9ef023aa0a72c18e756c335b6f45a7f072",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MD-2026-12-31/MD.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2054,8 +2054,8 @@
       ]
     },
     "ME": {
-      "version": "ME-2026-11-02",
-      "osmDate": "2026-11-02",
+      "version": "ME-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "ME",
       "title": "Muntenegru (toată țara)",
       "source": "https://download.geofabrik.de/europe/montenegro-latest.osm.pbf",
@@ -2064,30 +2064,30 @@
         {
           "kind": "map",
           "file": "ME.map.mbtiles",
-          "bytes": 49463296,
-          "sha256": "51c6346424c614650c1279020ee846055904eb52626a0e7549345fe3b0da2275",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/ME-2026-11-02/ME.map.mbtiles"
+          "bytes": 49594368,
+          "sha256": "a6f3a5499856744112c7f1c8aea075a5423a29222d3ebe27dbf5292f96d8c561",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/ME-2026-12-31/ME.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "ME.valhalla.tar",
-          "bytes": 32040960,
-          "sha256": "f4f34341cc05dfc5cd441b5ae2a4b0843d939c1452c9fe6288e99212ebecd26f",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/ME-2026-11-02/ME.valhalla.tar"
+          "bytes": 32102400,
+          "sha256": "5f72453e14a2531362cb882456aae4a8ada9acbb51fd7c057747551620626c73",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/ME-2026-12-31/ME.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "ME.search.sqlite",
-          "bytes": 4919296,
-          "sha256": "7739e556ab3a7494c348f09eacb56cb6f1a4f5be0248edc1a1845add57477e96",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/ME-2026-11-02/ME.search.sqlite"
+          "bytes": 4915200,
+          "sha256": "467e27e71108109d9d41ec6d90bd2b671101c2f59bb9429540317778f98ce516",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/ME-2026-12-31/ME.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "ME.pois.sqlite",
-          "bytes": 1294336,
-          "sha256": "879f751c2f50afe0b05d24a5c2efc15c7c1d9ee46eff286f7f81bb82791b9894",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/ME-2026-11-02/ME.pois.sqlite"
+          "bytes": 1335296,
+          "sha256": "ff2eb4a4701da5faca7d932fcc74536f88aeb79087f426e66790f1b34b6d7648",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/ME-2026-12-31/ME.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2100,8 +2100,8 @@
       ]
     },
     "MK": {
-      "version": "MK-2026-11-02",
-      "osmDate": "2026-11-02",
+      "version": "MK-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "MK",
       "title": "Macedonia de Nord (toată țara)",
       "source": "https://download.geofabrik.de/europe/macedonia-latest.osm.pbf",
@@ -2110,30 +2110,30 @@
         {
           "kind": "map",
           "file": "MK.map.mbtiles",
-          "bytes": 47128576,
-          "sha256": "041f7fb7d16f97ffcdee2872a0e4fa1326c2fd14545f2029baa856582faca68d",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MK-2026-11-02/MK.map.mbtiles"
+          "bytes": 48021504,
+          "sha256": "ffd13693c4035feedad85ceb7a1b565527600f7b43cb4c7cc8ca85046cfbdb04",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MK-2026-12-31/MK.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "MK.valhalla.tar",
-          "bytes": 37017600,
-          "sha256": "2dd7dec7e1575a262dbf2210aec99c02543dcfb00ef8d36ee15e3d2bf7511075",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MK-2026-11-02/MK.valhalla.tar"
+          "bytes": 37447680,
+          "sha256": "8a7044253ebbb1bc7f323d9e6fc0c5fcd0a89b174125112034fa6057ab5f5239",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MK-2026-12-31/MK.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "MK.search.sqlite",
-          "bytes": 8359936,
-          "sha256": "918f63621d99132e1d033b06edaa85128dee1755e0ac488f49bbc6e50e7956c0",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MK-2026-11-02/MK.search.sqlite"
+          "bytes": 8404992,
+          "sha256": "808c97d3e8d17c61a140642a89712ef47d942692e7745cea8171b221aa8a92c9",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MK-2026-12-31/MK.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "MK.pois.sqlite",
-          "bytes": 1339392,
-          "sha256": "b40e3cbfc7642b26d121ad4961720788f1976f52021d1c43fb53911d976c3045",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MK-2026-11-02/MK.pois.sqlite"
+          "bytes": 1372160,
+          "sha256": "ec7d59d9d7f18d9ce2031610a17840b7cd7f92d6616275ae876546316835cc8a",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MK-2026-12-31/MK.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2146,8 +2146,8 @@
       ]
     },
     "MT": {
-      "version": "MT-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "MT-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "MT",
       "title": "Malta (toată țara)",
       "source": "https://download.geofabrik.de/europe/malta-latest.osm.pbf",
@@ -2156,30 +2156,30 @@
         {
           "kind": "map",
           "file": "MT.map.mbtiles",
-          "bytes": 6508544,
-          "sha256": "aeebda980d216c4a9ebf9af02aa80f4f42a5ceaa707ae407dde6d8558ecdb3bd",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MT-2026-11-30/MT.map.mbtiles"
+          "bytes": 6541312,
+          "sha256": "0e9ca5b094b4aea73bd1669c078e5d81735179a4d10941537cac0c9152246ab3",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MT-2026-12-31/MT.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "MT.valhalla.tar",
-          "bytes": 12912640,
-          "sha256": "22574d5b6b7246386273a9bb14d8e49ea649a969f25e72f6af9187f497cedf02",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MT-2026-11-30/MT.valhalla.tar"
+          "bytes": 13056000,
+          "sha256": "41b866536df0046c86fbaabcd8d81734674dedc311dc77ace54ccfbefde488dc",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MT-2026-12-31/MT.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "MT.search.sqlite",
-          "bytes": 4177920,
-          "sha256": "95cbd79f0cdd255c30106e42aa91468647af2b5bd88471fac3110bc0f9593be5",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MT-2026-11-30/MT.search.sqlite"
+          "bytes": 4247552,
+          "sha256": "e57479c57258ec1f80b54a12e530d616807a82fa0cd62bfe9a2184c2f292181f",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MT-2026-12-31/MT.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "MT.pois.sqlite",
           "bytes": 839680,
-          "sha256": "ccf5b353586f566b0eb6bf3e3ea1748e8eb2abc75b6c1bea5f5044aa31f4e5de",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MT-2026-11-30/MT.pois.sqlite"
+          "sha256": "f7070eab251acd5c162bf4e1825fb57754e72d057dd891d7b57c74f3331c1894",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/MT-2026-12-31/MT.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2192,8 +2192,8 @@
       ]
     },
     "NL": {
-      "version": "NL-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "NL-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "NL",
       "title": "Olanda (toată țara)",
       "source": "https://download.geofabrik.de/europe/netherlands-latest.osm.pbf",
@@ -2202,30 +2202,30 @@
         {
           "kind": "map",
           "file": "NL.map.mbtiles",
-          "bytes": 699551744,
-          "sha256": "b6f384ca82d62645e1c994a1604971653e660a2c01c97be839c7723b883e5b29",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NL-2026-11-30/NL.map.mbtiles"
+          "bytes": 700915712,
+          "sha256": "07fb12fcd908926a76b87cfe4ad4bfc0401e9eaf526c33c8f45fb584713e68da",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NL-2026-12-31/NL.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "NL.valhalla.tar",
-          "bytes": 927375360,
-          "sha256": "8a95e0e9ac07becfb244f6b8935246204b71ebc1be19651667722ced80b5be91",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NL-2026-11-30/NL.valhalla.tar"
+          "bytes": 930856960,
+          "sha256": "62427560d3b687209d41074ee2d3c512ae9a854916bea9624f1e6e1a03350c2a",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NL-2026-12-31/NL.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "NL.search.sqlite",
-          "bytes": 1569845248,
-          "sha256": "efaea15cd4d19a479ee29824540b9d10ae919f9d65acbb128450fde2d4df8f7b",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NL-2026-11-30/NL.search.sqlite"
+          "bytes": 1571622912,
+          "sha256": "f675b0a5e668866605c060888b4ee81b1616d648d64c6be71250fdbb1ca7ed64",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NL-2026-12-31/NL.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "NL.pois.sqlite",
-          "bytes": 72933376,
-          "sha256": "d2380bde2b2e783a6ba9f2c6ad48fb97ab7fde8c79700d193892b670a9f6a17e",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NL-2026-11-30/NL.pois.sqlite"
+          "bytes": 74194944,
+          "sha256": "6a685aa801af509962bb7d2c530a49f468acdc5c53ebb96c25f180be88c29218",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NL-2026-12-31/NL.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2238,8 +2238,8 @@
       ]
     },
     "NO": {
-      "version": "NO-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "NO-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "NO",
       "title": "Norvegia (toată țara)",
       "source": "https://download.geofabrik.de/europe/norway-latest.osm.pbf",
@@ -2248,20 +2248,20 @@
         {
           "kind": "map",
           "file": "NO.map.mbtiles",
-          "bytes": 2226171904,
-          "sha256": "fccf66ea4db8bae9bf2bc076f812327ee7488b4b9e83d74037fa782f4470819b",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-11-30/NO.map.mbtiles.000",
+          "bytes": 2231185408,
+          "sha256": "2408d538c84b03dffd71623a6ed9af9efc95ff72fd7aa8b41087ac487278730a",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-12-31/NO.map.mbtiles.000",
           "chunks": [
             {
-              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-11-30/NO.map.mbtiles.000",
+              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-12-31/NO.map.mbtiles.000",
               "bytes": 1992294400,
-              "sha256": "b722432a2fe1abcd370034db54465b0363cd8400046627a7c18aacf84b56e0ea",
+              "sha256": "2adf776d3a64e41f2f8241ae43ee93411ae852bb567ae0a370609b5f220f7a67",
               "file": "NO.map.mbtiles.000"
             },
             {
-              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-11-30/NO.map.mbtiles.001",
-              "bytes": 233877504,
-              "sha256": "b9de17e1ca3642adc978fec1398722a96e3bd6af67f278e156a04714bbe202ce",
+              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-12-31/NO.map.mbtiles.001",
+              "bytes": 238891008,
+              "sha256": "bb442a113399e6caec9616f3a898a2e0d45ac3254a0ecf82d77da402057fb889",
               "file": "NO.map.mbtiles.001"
             }
           ]
@@ -2269,23 +2269,23 @@
         {
           "kind": "routing",
           "file": "NO.valhalla.tar",
-          "bytes": 697538560,
-          "sha256": "69a262692e30e13b3f7e7d1267382572ca3cc55b9089b86153e3e2ed1835f9fe",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-11-30/NO.valhalla.tar"
+          "bytes": 700395520,
+          "sha256": "6ba1e3d076ab0658f25b325877e0cc4bd0bcde8487d3496c6bf79625ed223f03",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-12-31/NO.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "NO.search.sqlite",
-          "bytes": 442204160,
-          "sha256": "281eceb30b507c6ec08048ca79f4af8691d4753bb7446b5d12ea575a862b08b9",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-11-30/NO.search.sqlite"
+          "bytes": 442531840,
+          "sha256": "a7881d2730396b94ec1e9b5290ff209a15cd6af11682d904b22ed10d3aa070f1",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-12-31/NO.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "NO.pois.sqlite",
-          "bytes": 15065088,
-          "sha256": "da3bc65f89297add9ef1d75a462f0344655d9f66080d941411015004377f7803",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-11-30/NO.pois.sqlite"
+          "bytes": 15196160,
+          "sha256": "a5b637e8c4861cbd1c4f36f3f0e680885da3fc52fdcffbcf78adcd8c0d2d9ae6",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/NO-2026-12-31/NO.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2298,8 +2298,8 @@
       ]
     },
     "PL": {
-      "version": "PL-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "PL-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "PL",
       "title": "Polonia (toată țara)",
       "source": "https://download.geofabrik.de/europe/poland-latest.osm.pbf",
@@ -2308,27 +2308,27 @@
         {
           "kind": "map",
           "file": "PL.map.mbtiles",
-          "bytes": 1865064448,
-          "sha256": "2ded4c9d5c954d3dbfade6f6a0591769f9a67cd727a737d02d5a84a11d474332",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-11-30/PL.map.mbtiles"
+          "bytes": 1872277504,
+          "sha256": "206468659fcd392da539e63ca54f228ad853c8156b67fa2072c8f8b8a248d349",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-12-31/PL.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "PL.valhalla.tar",
-          "bytes": 2311413760,
-          "sha256": "6d5a3c1d3152cd3bbe0e8e661b598c08eefebbf21947cfcabdf2e54d60ff9e75",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-11-30/PL.valhalla.tar.000",
+          "bytes": 2323558400,
+          "sha256": "1e6112e2d03d33375778c9321236061a978137bc4d255495b1424315bd0c5ad8",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-12-31/PL.valhalla.tar.000",
           "chunks": [
             {
-              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-11-30/PL.valhalla.tar.000",
+              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-12-31/PL.valhalla.tar.000",
               "bytes": 1992294400,
-              "sha256": "5a1aaed4a43658869d451374160c2cdf6cd9378db24e29c2c4af45704b25e99d",
+              "sha256": "36869e6bbcec5080ea388cf89e69d9b9faa9643f68e8952f471f9855b4f0e5f9",
               "file": "PL.valhalla.tar.000"
             },
             {
-              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-11-30/PL.valhalla.tar.001",
-              "bytes": 319119360,
-              "sha256": "17ce07405dbbd4e83ad3d6d66773e9ddef06539e5d6a4b4ca93bc7e20a92159f",
+              "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-12-31/PL.valhalla.tar.001",
+              "bytes": 331264000,
+              "sha256": "e38de182db902c9c4ff63b384db4f602fd500cfd0d9cc2acf1d3a70f17e431e6",
               "file": "PL.valhalla.tar.001"
             }
           ]
@@ -2336,16 +2336,16 @@
         {
           "kind": "search",
           "file": "PL.search.sqlite",
-          "bytes": 1510834176,
-          "sha256": "dfeb4c45b18db9477cbd50b53df8843e5d7736fe3bc77b1e024eddd9d7908afa",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-11-30/PL.search.sqlite"
+          "bytes": 1514471424,
+          "sha256": "ebefa3b4a16cf381640cd8ff346a80b566f183842b7d57b122a404cca8c7f2e7",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-12-31/PL.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "PL.pois.sqlite",
-          "bytes": 93749248,
-          "sha256": "2386a75fbb75f5dab47d45b3d302ceccb97a4a71de1f2f3cecc701366cecfec3",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-11-30/PL.pois.sqlite"
+          "bytes": 94400512,
+          "sha256": "2ad60c2f8180b459727d173d86db3e55e9208c6e7514a31c12af07913e2c4ede",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PL-2026-12-31/PL.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2358,8 +2358,8 @@
       ]
     },
     "PT": {
-      "version": "PT-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "PT-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "PT",
       "title": "Portugalia (toată țara)",
       "source": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
@@ -2368,30 +2368,30 @@
         {
           "kind": "map",
           "file": "PT.map.mbtiles",
-          "bytes": 410112000,
-          "sha256": "a1a50f8b257549020cc46253709af62ca825486afdb4e4e48500d788aac1c764",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PT-2026-11-30/PT.map.mbtiles"
+          "bytes": 411394048,
+          "sha256": "649635f9614e309c04ad3064841742c0fc1dca4df1ac3e53c5d90520b4370fe2",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PT-2026-12-31/PT.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "PT.valhalla.tar",
-          "bytes": 572631040,
-          "sha256": "907677d932e302b9a672fc485d809a8b1f838b1664f60ddc4d87cd23c934532d",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PT-2026-11-30/PT.valhalla.tar"
+          "bytes": 574453760,
+          "sha256": "e1424864d2245fc0e75d26d032e8c909626d5d05f90585f40c05f5e8b3b60e7d",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PT-2026-12-31/PT.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "PT.search.sqlite",
-          "bytes": 194351104,
-          "sha256": "441b61ccb87c206b9dcde92d29fe797751bb15fbd4254229f63eb0b56216e797",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PT-2026-11-30/PT.search.sqlite"
+          "bytes": 196231168,
+          "sha256": "1ad9766de48eb0817585e77f6b7db7fd7f78634d843d0e297252d893f0ed9adb",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PT-2026-12-31/PT.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "PT.pois.sqlite",
-          "bytes": 33505280,
-          "sha256": "38745f964e41452cdcc5634a31dc154e6a8085ba920dbc8a8547b3d10e47f02d",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PT-2026-11-30/PT.pois.sqlite"
+          "bytes": 33853440,
+          "sha256": "c27ce6b768a08093b8d7a86c6f479ac74f5489c50f548fc08402c34472bc5db7",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/PT-2026-12-31/PT.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2450,8 +2450,8 @@
       "title": "România (toată țara)"
     },
     "RS": {
-      "version": "RS-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "RS-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "RS",
       "title": "Serbia și Kosovo",
       "source": "https://download.geofabrik.de/europe/serbia-latest.osm.pbf https://download.geofabrik.de/europe/kosovo-latest.osm.pbf",
@@ -2460,30 +2460,30 @@
         {
           "kind": "map",
           "file": "RS.map.mbtiles",
-          "bytes": 299118592,
-          "sha256": "148c906a276dc383ef9ca4a1b2e98ab38dc4a1a44f8e9299e85767b06588beb9",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/RS-2026-11-30/RS.map.mbtiles"
+          "bytes": 300474368,
+          "sha256": "9c7c53297d40faa63b28064d79ce6ea7b8008c1ce3dc4f0367da3a545bf8b6b9",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/RS-2026-12-31/RS.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "RS.valhalla.tar",
-          "bytes": 258621440,
-          "sha256": "f5dddd4244a59a166e2d227e19f3008491d92a22a54d3d7f894ed154c8b8ab0c",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/RS-2026-11-30/RS.valhalla.tar"
+          "bytes": 259205120,
+          "sha256": "f90804accb363743a6c0236f309adeb992741801c84cf4a498d1f5ebcdcf295e",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/RS-2026-12-31/RS.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "RS.search.sqlite",
-          "bytes": 651157504,
-          "sha256": "8e19f96522ea0af9072bf93b66b74fe3d4c7719faedd0aa6d748e3e103ff9d16",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/RS-2026-11-30/RS.search.sqlite"
+          "bytes": 653307904,
+          "sha256": "937eaf27c30073b306b66d19072786db689aaeeccd755a41519fb6e60502ca98",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/RS-2026-12-31/RS.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "RS.pois.sqlite",
-          "bytes": 12664832,
-          "sha256": "4927e384b4c88834f5adfb7dad621fe184b04f77dd5dea94cc816be890161352",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/RS-2026-11-30/RS.pois.sqlite"
+          "bytes": 13152256,
+          "sha256": "808e9aec107b1face234ba737fc0128990426ab50fcc1c6931267fa6c16e2397",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/RS-2026-12-31/RS.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2542,8 +2542,8 @@
       ]
     },
     "SI": {
-      "version": "SI-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "SI-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "SI",
       "title": "Slovenia (toată țara)",
       "source": "https://download.geofabrik.de/europe/slovenia-latest.osm.pbf",
@@ -2552,30 +2552,30 @@
         {
           "kind": "map",
           "file": "SI.map.mbtiles",
-          "bytes": 231440384,
-          "sha256": "b287d1bf0146863f74be9e90d1e2d6c8966ac6f4a85f6ebe1acd7f8433b409ee",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SI-2026-11-30/SI.map.mbtiles"
+          "bytes": 231686144,
+          "sha256": "6b5f1471863b1b819307f26cdb6d7e89e24ab9ca96dc0eddfb3fec1c6f1b820e",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SI-2026-12-31/SI.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "SI.valhalla.tar",
-          "bytes": 174182400,
-          "sha256": "6c8e7632e3efc69769599e080995227009c350b1039884323bc0444859c4ebe6",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SI-2026-11-30/SI.valhalla.tar"
+          "bytes": 175329280,
+          "sha256": "56eecce6e4bb62442eb4b66ccc95887cf61d9b15e8f6f6ea2bab9cf66fb6b407",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SI-2026-12-31/SI.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "SI.search.sqlite",
-          "bytes": 133701632,
-          "sha256": "ed69ce7345451163b686e7e53eacb4523779255e6b5303a9fca9b7942a567b9d",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SI-2026-11-30/SI.search.sqlite"
+          "bytes": 134410240,
+          "sha256": "483a4dd71aa7f18b7198c0ef8bc26487d7aa1a1292b8e806120c637aceb5c9da",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SI-2026-12-31/SI.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "SI.pois.sqlite",
-          "bytes": 6639616,
-          "sha256": "4c67b56c6fb4228d9814e1d4717b558cff1f0eb4ba37020ab72a7a6857e24dc6",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SI-2026-11-30/SI.pois.sqlite"
+          "bytes": 6742016,
+          "sha256": "e6e4e5eba83f867dc367e3bb2f88c6b7edc24991b6fc513bc6d8f8c5f65a34b1",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SI-2026-12-31/SI.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2588,8 +2588,8 @@
       ]
     },
     "SK": {
-      "version": "SK-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "SK-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "SK",
       "title": "Slovacia (toată țara)",
       "source": "https://download.geofabrik.de/europe/slovakia-latest.osm.pbf",
@@ -2598,30 +2598,30 @@
         {
           "kind": "map",
           "file": "SK.map.mbtiles",
-          "bytes": 287686656,
-          "sha256": "510575e45c60a0bdd2431a46a3ff4d26fce13b0c47903bbac81509278103cd0e",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SK-2026-11-30/SK.map.mbtiles"
+          "bytes": 289742848,
+          "sha256": "03c5c5b32c3c2d8a444e82300c2815d1dd25996ab98c3982cd6a156d470d1189",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SK-2026-12-31/SK.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "SK.valhalla.tar",
-          "bytes": 342108160,
-          "sha256": "d91e56e089bff57979e9cbbedb80af9bf87cf4e90787bc0a025d1a701967c0c1",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SK-2026-11-30/SK.valhalla.tar"
+          "bytes": 344350720,
+          "sha256": "dbbac11a32040be6eba192cdba1c26c7fdb63a279f25a89177113f7e3c6b8e87",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SK-2026-12-31/SK.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "SK.search.sqlite",
-          "bytes": 266919936,
-          "sha256": "2ed41da715e383f84dc12d49489019e14f7fd3ff149b25a790d364bd87936ff8",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SK-2026-11-30/SK.search.sqlite"
+          "bytes": 267055104,
+          "sha256": "4c08c4ce3054c1c7292292edc961fc3642d45013070f2b4e710919a82243490d",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SK-2026-12-31/SK.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "SK.pois.sqlite",
-          "bytes": 17190912,
-          "sha256": "8e99bcad2246b910f6783abefd5dbd1ddcf156dc594cc584570329ae3933dd46",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SK-2026-11-30/SK.pois.sqlite"
+          "bytes": 17309696,
+          "sha256": "bc4c570ccf4cdfda075d0e5653ec3e886251fe1e219ffeba1c8d21178869fd6e",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/SK-2026-12-31/SK.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2634,8 +2634,8 @@
       ]
     },
     "TR": {
-      "version": "TR-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "TR-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "TR",
       "title": "Turcia (toată țara)",
       "source": "https://download.geofabrik.de/europe/turkey-latest.osm.pbf",
@@ -2644,30 +2644,30 @@
         {
           "kind": "map",
           "file": "TR.map.mbtiles",
-          "bytes": 949854208,
-          "sha256": "d9cda830c1083cfae15208a18db8747ff1ce41ca5f22bb094fb93c744214f7f0",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/TR-2026-11-30/TR.map.mbtiles"
+          "bytes": 952819712,
+          "sha256": "e5a45f15d214aaa40f3668f733a6765f5cc985965a7d34e1b1de397235fe23d9",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/TR-2026-12-31/TR.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "TR.valhalla.tar",
-          "bytes": 1128714240,
-          "sha256": "c1a59302e5c0fba82340f7fc53561d83e90f54a84048b2c739eb63e880fc1f37",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/TR-2026-11-30/TR.valhalla.tar"
+          "bytes": 1132728320,
+          "sha256": "095a9b5f8417df6cd4466625ec2fe15ed00dac7b87d41d5481ce198b09b3cca9",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/TR-2026-12-31/TR.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "TR.search.sqlite",
-          "bytes": 149049344,
-          "sha256": "5d3e9acde54a17479a0e65a2109f2f8e8e0fb3b61a82fa10da9dad2d63b71260",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/TR-2026-11-30/TR.search.sqlite"
+          "bytes": 151355392,
+          "sha256": "29b9e999a3295c66ccd61ba84d7331c4132d15d9f15872eff624039ac5b0d232",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/TR-2026-12-31/TR.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "TR.pois.sqlite",
-          "bytes": 23109632,
-          "sha256": "e1819c3c1aee4e046ecfe66c99813a278beada9bd4c0b81a30b0af1ad657d3b0",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/TR-2026-11-30/TR.pois.sqlite"
+          "bytes": 23384064,
+          "sha256": "2281d6445cd214aec6613ccf153b192f43bdbf1322e4b9622082f946d4c2591f",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/TR-2026-12-31/TR.pois.sqlite"
         },
         {
           "kind": "restrictions",
@@ -2680,8 +2680,8 @@
       ]
     },
     "UA": {
-      "version": "UA-2026-11-30",
-      "osmDate": "2026-11-30",
+      "version": "UA-2026-12-31",
+      "osmDate": "2026-12-31",
       "country": "UA",
       "title": "Ucraina (toată țara)",
       "source": "https://download.geofabrik.de/europe/ukraine-latest.osm.pbf",
@@ -2690,30 +2690,30 @@
         {
           "kind": "map",
           "file": "UA.map.mbtiles",
-          "bytes": 1393512448,
-          "sha256": "0d47646983d855dde5e08e6b22d6b41880dc18faca56d35225f91f048ec009af",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/UA-2026-11-30/UA.map.mbtiles"
+          "bytes": 1399267328,
+          "sha256": "cf82580799a7aaf39575b8de656240639dd60a7bf463d9aa89ea1ee4f0327d92",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/UA-2026-12-31/UA.map.mbtiles"
         },
         {
           "kind": "routing",
           "file": "UA.valhalla.tar",
-          "bytes": 1006612480,
-          "sha256": "1756135733a319e31782568eafcd14ea91fa4cb7ccad1bfba612e0cca6abec81",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/UA-2026-11-30/UA.valhalla.tar"
+          "bytes": 1010094080,
+          "sha256": "6c6df0c3b72dec4bcaedea4be63566301de0b1f6cecf038a4660fd563beeeecf",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/UA-2026-12-31/UA.valhalla.tar"
         },
         {
           "kind": "search",
           "file": "UA.search.sqlite",
-          "bytes": 533647360,
-          "sha256": "1e054a76de53ec1d058651fe9e952a7282012a3a708b130d47befaceb344d998",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/UA-2026-11-30/UA.search.sqlite"
+          "bytes": 535552000,
+          "sha256": "19891c3dfbe94f303e4152e5b06a48c4387297e8f981ea23293cbc3337b561cc",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/UA-2026-12-31/UA.search.sqlite"
         },
         {
           "kind": "pois",
           "file": "UA.pois.sqlite",
-          "bytes": 31555584,
-          "sha256": "8cddedeca415f66d448e56184a6666fe0b8c1284ea749b0fb9e3f3c6d9d1f7f4",
-          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/UA-2026-11-30/UA.pois.sqlite"
+          "bytes": 31752192,
+          "sha256": "9c8f49bf8edb8d3009b38edfece101dd243e70e7355662e3fe6962064ef31acf",
+          "url": "https://github.com/b3nnyray13/osm-offline-packs/releases/download/UA-2026-12-31/UA.pois.sqlite"
         },
         {
           "kind": "restrictions",
